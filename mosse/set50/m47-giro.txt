@@ -1,0 +1,17 @@
+# m47, famiglia giro. Generato da genera-set50.py
+WEST 6
+SOUTH 2
+WEST 4
+SOUTH 2
+EAST 20
+NORTH 2
+WEST 4
+NORTH 8
+EAST 11
+NORTH 8
+WEST 4
+EAST 9
+SOUTH 2
+EAST 2
+NORTH 2
+EAST 9

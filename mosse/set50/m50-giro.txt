@@ -1,0 +1,14 @@
+# m50, famiglia giro. Generato da genera-set50.py
+EAST 6
+SOUTH 2
+EAST 4
+SOUTH 2
+WEST 20
+NORTH 2
+EAST 4
+NORTH 12
+WEST 4
+NORTH 4
+SOUTH 2
+EAST 20
+NORTH 2

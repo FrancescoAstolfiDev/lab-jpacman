@@ -1,0 +1,5 @@
+# m39, famiglia fermo. Generato da genera-set50.py
+EAST 1
+NORTH 2
+EAST 2
+NORTH 94

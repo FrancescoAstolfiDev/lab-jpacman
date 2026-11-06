@@ -1,0 +1,14 @@
+{
+  "lst" : [
+    {
+      "className" : "nl.tudelft.jpacman.game.Game",
+      "methodName" : "move",
+      "annotation" : {
+        "invivoTestClass" : "nl.tudelft.jpacman.invivo.InVivoLiveGameSuite",
+        "invivoTest" : "runAll",
+        "carvingDepth" : 1,
+        "pauseOtherThreads" : false
+      }
+    }
+  ]
+}

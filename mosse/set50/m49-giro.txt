@@ -1,0 +1,18 @@
+# m49, famiglia giro. Generato da genera-set50.py
+WEST 6
+SOUTH 2
+WEST 4
+SOUTH 2
+NORTH 2
+EAST 4
+NORTH 16
+WEST 4
+SOUTH 2
+EAST 11
+NORTH 2
+EAST 9
+SOUTH 4
+WEST 4
+SOUTH 12
+EAST 4
+SOUTH 2
