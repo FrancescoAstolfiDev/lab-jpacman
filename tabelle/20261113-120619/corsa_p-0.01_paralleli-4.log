@@ -1,0 +1,185 @@
+Risultati in: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-121919_file-50_paralleli-4_fantasmi_p-0.01_jvm-unica_seed-42_k-16
+Comando: ./lab-jpacman.sh fantasmi mosse=<file> k=16 p=0.01 seed=42
+File: 50, partite in parallelo: 4, JVM: unica. Risultati in: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-121919_file-50_paralleli-4_fantasmi_p-0.01_jvm-unica_seed-42_k-16/fantasmi_jvm=unica_k=16_p=0.01_seed=42.csv
+[1/50] m01 ok 28s (JVM con 4 partite) partita=1 mosse=43/378 score=360 vivo=false tempoInMoveMs=98.4 mediaPerMossaMs=2.29 file=mosse/set50/m01-copertura.txt partita=1 stati=51 suite=0 test-falliti=0 errori=0
+[2/50] m02 ok 28s (JVM con 4 partite) partita=2 mosse=35/368 score=330 vivo=false tempoInMoveMs=85.1 mediaPerMossaMs=2.43 file=mosse/set50/m02-copertura.txt partita=2 stati=42 suite=0 test-falliti=0 errori=0
+[3/50] m03 ok 28s (JVM con 4 partite) partita=3 mosse=34/441 score=330 vivo=false tempoInMoveMs=66.7 mediaPerMossaMs=1.96 file=mosse/set50/m03-copertura.txt partita=3 stati=45 suite=0 test-falliti=0 errori=0
+[4/50] m04 ok 28s (JVM con 4 partite) partita=4 mosse=65/375 score=630 vivo=false tempoInMoveMs=156.3 mediaPerMossaMs=2.41 file=mosse/set50/m04-copertura.txt partita=4 stati=72 suite=0 test-falliti=0 errori=0
+[5/50] m05 ok 25s (JVM con 4 partite) partita=1 mosse=40/471 score=340 vivo=false tempoInMoveMs=59.0 mediaPerMossaMs=1.47 file=mosse/set50/m05-copertura.txt partita=1 stati=49 suite=0 test-falliti=0 errori=0
+[6/50] m06 ok 25s (JVM con 4 partite) partita=2 mosse=24/363 score=170 vivo=false tempoInMoveMs=36.3 mediaPerMossaMs=1.51 file=mosse/set50/m06-copertura.txt partita=2 stati=35 suite=0 test-falliti=0 errori=0
+[7/50] m07 ok 25s (JVM con 4 partite) partita=3 mosse=40/197 score=260 vivo=false tempoInMoveMs=68.7 mediaPerMossaMs=1.72 file=mosse/set50/m07-regione.txt partita=3 stati=53 suite=0 test-falliti=0 errori=0
+[8/50] m08 ok 25s (JVM con 4 partite) partita=4 mosse=42/72 score=270 vivo=false tempoInMoveMs=79.0 mediaPerMossaMs=1.88 file=mosse/set50/m08-regione.txt partita=4 stati=55 suite=0 test-falliti=0 errori=0
+[9/50] m09 ok 27s (JVM con 4 partite) partita=1 mosse=35/182 score=50 vivo=false tempoInMoveMs=93.1 mediaPerMossaMs=2.66 file=mosse/set50/m09-regione.txt partita=1 stati=48 suite=0 test-falliti=0 errori=0
+[10/50] m10 ok 27s (JVM con 4 partite) partita=2 mosse=48/66 score=260 vivo=false tempoInMoveMs=149.5 mediaPerMossaMs=3.11 file=mosse/set50/m10-regione.txt partita=2 stati=57 suite=0 test-falliti=0 errori=0
+[11/50] m11 ok 27s (JVM con 4 partite) partita=3 mosse=63/157 score=270 vivo=false tempoInMoveMs=188.5 mediaPerMossaMs=2.99 file=mosse/set50/m11-regione.txt partita=3 stati=72 suite=0 test-falliti=0 errori=0
+[12/50] m12 ok 27s (JVM con 4 partite) partita=4 mosse=14/108 score=60 vivo=false tempoInMoveMs=95.8 mediaPerMossaMs=6.85 file=mosse/set50/m12-regione.txt partita=4 stati=20 suite=0 test-falliti=0 errori=0
+[13/50] m13 ok 27s (JVM con 4 partite) partita=1 mosse=32/185 score=180 vivo=false tempoInMoveMs=92.5 mediaPerMossaMs=2.89 file=mosse/set50/m13-regione.txt partita=1 stati=39 suite=0 test-falliti=0 errori=0
+[14/50] m14 ok 27s (JVM con 4 partite) partita=2 mosse=31/104 score=170 vivo=false tempoInMoveMs=115.0 mediaPerMossaMs=3.71 file=mosse/set50/m14-regione.txt partita=2 stati=36 suite=0 test-falliti=0 errori=0
+[15/50] m15 ok 27s (JVM con 4 partite) partita=3 mosse=56/74 score=160 vivo=false tempoInMoveMs=147.5 mediaPerMossaMs=2.63 file=mosse/set50/m15-regione.txt partita=3 stati=64 suite=0 test-falliti=0 errori=0
+[16/50] m16 ok 27s (JVM con 4 partite) partita=4 mosse=66/182 score=450 vivo=false tempoInMoveMs=150.9 mediaPerMossaMs=2.29 file=mosse/set50/m16-casuale.txt partita=4 stati=70 suite=0 test-falliti=0 errori=0
+[17/50] m17 ok 31s (JVM con 4 partite) partita=1 mosse=55/203 score=530 vivo=false tempoInMoveMs=129.1 mediaPerMossaMs=2.35 file=mosse/set50/m17-casuale.txt partita=1 stati=63 suite=0 test-falliti=0 errori=0
+[18/50] m18 ok 31s (JVM con 4 partite) partita=2 mosse=72/200 score=560 vivo=false tempoInMoveMs=193.0 mediaPerMossaMs=2.68 file=mosse/set50/m18-casuale.txt partita=2 stati=85 suite=0 test-falliti=0 errori=0
+[19/50] m19 ok 31s (JVM con 4 partite) partita=3 mosse=97/103 score=630 vivo=false tempoInMoveMs=224.6 mediaPerMossaMs=2.32 file=mosse/set50/m19-casuale.txt partita=3 stati=110 suite=0 test-falliti=0 errori=0
+[20/50] m20 ok 31s (JVM con 4 partite) partita=4 mosse=43/288 score=410 vivo=false tempoInMoveMs=105.5 mediaPerMossaMs=2.45 file=mosse/set50/m20-casuale.txt partita=4 stati=49 suite=0 test-falliti=0 errori=0
+[21/50] m21 ok 26s (JVM con 4 partite) partita=1 mosse=59/123 score=560 vivo=false tempoInMoveMs=160.6 mediaPerMossaMs=2.72 file=mosse/set50/m21-casuale.txt partita=1 stati=72 suite=0 test-falliti=0 errori=0
+[22/50] m22 ok 26s (JVM con 4 partite) partita=2 mosse=20/76 score=120 vivo=false tempoInMoveMs=68.7 mediaPerMossaMs=3.44 file=mosse/set50/m22-casuale.txt partita=2 stati=30 suite=0 test-falliti=0 errori=0
+[23/50] m23 ok 26s (JVM con 4 partite) partita=3 mosse=46/143 score=310 vivo=false tempoInMoveMs=132.5 mediaPerMossaMs=2.88 file=mosse/set50/m23-casuale.txt partita=3 stati=68 suite=0 test-falliti=0 errori=0
+[24/50] m24 ok 26s (JVM con 4 partite) partita=4 mosse=51/102 score=310 vivo=false tempoInMoveMs=130.2 mediaPerMossaMs=2.55 file=mosse/set50/m24-casuale.txt partita=4 stati=60 suite=0 test-falliti=0 errori=0
+[25/50] m25 ok 29s (JVM con 4 partite) partita=1 mosse=72/168 score=350 vivo=false tempoInMoveMs=156.0 mediaPerMossaMs=2.17 file=mosse/set50/m25-casuale.txt partita=1 stati=96 suite=0 test-falliti=0 errori=0
+[26/50] m26 ok 29s (JVM con 4 partite) partita=2 mosse=78/277 score=320 vivo=false tempoInMoveMs=147.8 mediaPerMossaMs=1.90 file=mosse/set50/m26-tunnel.txt partita=2 stati=95 suite=0 test-falliti=0 errori=0
+[27/50] m27 ok 29s (JVM con 4 partite) partita=3 mosse=32/169 score=170 vivo=false tempoInMoveMs=50.8 mediaPerMossaMs=1.59 file=mosse/set50/m27-tunnel.txt partita=3 stati=39 suite=0 test-falliti=0 errori=0
+[28/50] m28 ok 29s (JVM con 4 partite) partita=4 mosse=53/156 score=350 vivo=false tempoInMoveMs=142.8 mediaPerMossaMs=2.69 file=mosse/set50/m28-tunnel.txt partita=4 stati=61 suite=0 test-falliti=0 errori=0
+[29/50] m29 ok 30s (JVM con 4 partite) partita=1 mosse=54/196 score=260 vivo=false tempoInMoveMs=131.6 mediaPerMossaMs=2.44 file=mosse/set50/m29-tunnel.txt partita=1 stati=64 suite=0 test-falliti=0 errori=0
+[30/50] m30 ok 30s (JVM con 4 partite) partita=2 mosse=89/164 score=260 vivo=false tempoInMoveMs=177.2 mediaPerMossaMs=1.99 file=mosse/set50/m30-tunnel.txt partita=2 stati=101 suite=0 test-falliti=0 errori=0
+[31/50] m31 ok 30s (JVM con 4 partite) partita=3 mosse=23/167 score=120 vivo=false tempoInMoveMs=63.5 mediaPerMossaMs=2.76 file=mosse/set50/m31-tunnel.txt partita=3 stati=28 suite=0 test-falliti=0 errori=0
+[32/50] m32 ok 30s (JVM con 4 partite) partita=4 mosse=68/147 score=360 vivo=false tempoInMoveMs=141.9 mediaPerMossaMs=2.09 file=mosse/set50/m32-muri.txt partita=4 stati=82 suite=0 test-falliti=0 errori=0
+[33/50] m33 ok 35s (JVM con 4 partite) partita=1 mosse=29/129 score=60 vivo=false tempoInMoveMs=68.6 mediaPerMossaMs=2.37 file=mosse/set50/m33-muri.txt partita=1 stati=44 suite=0 test-falliti=0 errori=0
+[34/50] m34 ok 35s (JVM con 4 partite) partita=2 mosse=44/230 score=200 vivo=false tempoInMoveMs=73.5 mediaPerMossaMs=1.67 file=mosse/set50/m34-muri.txt partita=2 stati=57 suite=0 test-falliti=0 errori=0
+[35/50] m35 ok 35s (JVM con 4 partite) partita=3 mosse=40/137 score=130 vivo=false tempoInMoveMs=86.6 mediaPerMossaMs=2.16 file=mosse/set50/m35-muri.txt partita=3 stati=55 suite=0 test-falliti=0 errori=0
+[36/50] m36 ok 35s (JVM con 4 partite) partita=4 mosse=133/144 score=530 vivo=false tempoInMoveMs=123.7 mediaPerMossaMs=0.93 file=mosse/set50/m36-muri.txt partita=4 stati=183 suite=0 test-falliti=0 errori=0
+[37/50] m37 ok 34s (JVM con 4 partite) partita=1 mosse=128/128 score=610 vivo=true tempoInMoveMs=188.8 mediaPerMossaMs=1.47 file=mosse/set50/m37-muri.txt partita=1 stati=152 suite=0 test-falliti=0 errori=0
+[38/50] m38 ok 34s (JVM con 4 partite) partita=2 mosse=48/92 score=190 vivo=false tempoInMoveMs=85.5 mediaPerMossaMs=1.78 file=mosse/set50/m38-fermo.txt partita=2 stati=60 suite=0 test-falliti=0 errori=0
+[39/50] m39 ok 34s (JVM con 4 partite) partita=3 mosse=33/99 score=50 vivo=false tempoInMoveMs=81.7 mediaPerMossaMs=2.47 file=mosse/set50/m39-fermo.txt partita=3 stati=52 suite=0 test-falliti=0 errori=0
+[40/50] m40 ok 34s (JVM con 4 partite) partita=4 mosse=41/115 score=60 vivo=false tempoInMoveMs=94.8 mediaPerMossaMs=2.31 file=mosse/set50/m40-fermo.txt partita=4 stati=58 suite=0 test-falliti=0 errori=0
+[41/50] m41 ok 31s (JVM con 4 partite) partita=1 mosse=51/158 score=80 vivo=false tempoInMoveMs=126.9 mediaPerMossaMs=2.49 file=mosse/set50/m41-fermo.txt partita=1 stati=61 suite=0 test-falliti=0 errori=0
+[42/50] m42 ok 31s (JVM con 4 partite) partita=2 mosse=44/78 score=90 vivo=false tempoInMoveMs=216.2 mediaPerMossaMs=4.91 file=mosse/set50/m42-fermo.txt partita=2 stati=56 suite=0 test-falliti=0 errori=0
+[43/50] m43 ok 31s (JVM con 4 partite) partita=3 mosse=105/105 score=870 vivo=true tempoInMoveMs=251.3 mediaPerMossaMs=2.39 file=mosse/set50/m43-giro.txt partita=3 stati=126 suite=0 test-falliti=0 errori=0
+[44/50] m44 ok 31s (JVM con 4 partite) partita=4 mosse=63/113 score=390 vivo=false tempoInMoveMs=238.5 mediaPerMossaMs=3.78 file=mosse/set50/m44-giro.txt partita=4 stati=74 suite=0 test-falliti=0 errori=0
+[45/50] m45 ok 30s (JVM con 4 partite) partita=1 mosse=90/90 score=800 vivo=true tempoInMoveMs=169.9 mediaPerMossaMs=1.89 file=mosse/set50/m45-giro.txt partita=1 stati=112 suite=0 test-falliti=0 errori=0
+[46/50] m46 ok 30s (JVM con 4 partite) partita=2 mosse=94/94 score=810 vivo=true tempoInMoveMs=514.0 mediaPerMossaMs=5.47 file=mosse/set50/m46-giro.txt partita=2 stati=116 suite=1 test-falliti=0 errori=0
+[47/50] m47 ok 30s (JVM con 4 partite) partita=3 mosse=95/95 score=810 vivo=true tempoInMoveMs=517.6 mediaPerMossaMs=5.45 file=mosse/set50/m47-giro.txt partita=3 stati=110 suite=0 test-falliti=0 errori=0
+[48/50] m48 ok 30s (JVM con 4 partite) partita=4 mosse=34/113 score=310 vivo=false tempoInMoveMs=109.2 mediaPerMossaMs=3.21 file=mosse/set50/m48-giro.txt partita=4 stati=42 suite=0 test-falliti=0 errori=0
+[49/50] m49 ok 30s (JVM con 2 partite) partita=1 mosse=90/90 score=810 vivo=true tempoInMoveMs=134.0 mediaPerMossaMs=1.49 file=mosse/set50/m49-giro.txt partita=1 stati=116 suite=0 test-falliti=0 errori=0
+[50/50] m50 ok 30s (JVM con 2 partite) partita=2 mosse=84/84 score=820 vivo=true tempoInMoveMs=132.2 mediaPerMossaMs=1.57 file=mosse/set50/m50-giro.txt partita=2 stati=100 suite=0 test-falliti=0 errori=0
+Finito: 50 eseguiti, 0 gia' presenti
+Misure: ./esperimenti.sh file=50 paralleli=4 fantasmi p=0.01 jvm=unica seed=42 k=16
+Partite misurate: 50 (m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 m13 m14 m15 m16 m17 m18 m19 m20 m21 m22 m23 m24 m25 m26 m27 m28 m29 m30 m31 m32 m33 m34 m35 m36 m37 m38 m39 m40 m41 m42 m43 m44 m45 m46 m47 m48 m49 m50)
+Partite in parallelo: 4 (nella stessa JVM), tempi e durate alterati dalla concorrenza
+Misure di ogni partita: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-121919_file-50_paralleli-4_fantasmi_p-0.01_jvm-unica_seed-42_k-16/partite.csv
+
+== 1. Flusso di invocazione dei metodi per thread (medie per partita)
+
+thread                       partite     chiamate  attivo_s   chiamate/s inSessione  metodo piu' chiamato
+AWT-EventQueue-1                  50       729480       9.1      79869.7          0  nl.tudelft.jpacman.sprite.ImageSprite.draw(Ljava/awt/Graphics;IIII)V
+pool-10-thread-1                  16       443612       6.3      70515.7          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-5-thread-1                   19       307720       6.3      48714.6          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-18-thread-1                  18       245265       4.7      52530.1          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-14-thread-1                  24       132752       4.6      29148.3          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-19-thread-1                  18       115573       5.3      21701.9          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-9-thread-1                   22       112938       4.9      23167.1       2249  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-13-thread-1                  24        96101       4.9      19518.6          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-1                         13        94207       6.1      15330.6          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-4-thread-1                   25        93928       5.1      18479.4          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-4                         12        88750       5.8      15244.6          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-3                         12        87861       5.7      15317.1          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-2                         13        86816       5.7      15309.4          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-2-thread-1                   25        75197       5.0      15082.0          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-17-thread-1                  21        74194       4.8      15476.6          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-20-thread-1                  21        70972       4.8      14755.8          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-3-thread-1                   25        69630       5.1      13674.5          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-8-thread-1                   25        68105       4.6      14834.0          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-15-thread-1                  27        65851       4.3      15444.5          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-7-thread-1                   25        64689       4.6      13962.4          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-12-thread-1                  27        59067       4.3      13827.4          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+main                              50        13491      11.5       1172.6          0  nl.tudelft.jpacman.board.Square.link(Lnl/tudelft/jpacman/board/Square;Lnl/tudelft/jpacman/board/Direction;)V
+pool-1-thread-1                   13          927       9.2        100.4          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-6-thread-1                   13          919       9.1        100.4          0  nl.tudelft.jpacman.ui.ScorePanel.refresh()V
+pool-11-thread-1                  12          907       9.0        100.5          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-16-thread-1                  12          887       8.8        100.5          0  nl.tudelft.jpacman.level.Player.getScore()I
+
+Thread che hanno invocato metodi del gioco: 11.2 per partita
+Thread attivi in parallelo, per secondo di partita: media 6.18, massimo 18 (su 596 secondi)
+Serie per secondo (partita,thread,secondo,chiamate): /home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-121919_file-50_paralleli-4_fantasmi_p-0.01_jvm-unica_seed-42_k-16/tutti-flusso.csv
+
+== 2. Durata delle sessioni in-vivo
+
+Sessioni: 1 (0.0 per partita)  media: 335.811 ms  minima: 335.811 ms  massima: 335.811 ms
+
+== 3. Tempo medio di esecuzione di un metodo di JPacman
+
+Su tutte le invocazioni:              15.187 us  (84793353 invocazioni, 140 metodi diversi)
+Escludendo i metodi annotati:         14.985 us  (84787027 invocazioni)
+Mediana dei tempi medi dei metodi:    36.420 us  (meta' dei metodi dura in media meno di cosi')
+
+Metodi piu' invocati (chiamate, tempo medio):
+    17467938      0.079 us  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+    10854837      0.106 us  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+    10138539      0.040 us  nl.tudelft.jpacman.board.Board.squareAt(II)Lnl/tudelft/jpacman/board/Square;
+     7135762      1.038 us  nl.tudelft.jpacman.sprite.ImageSprite.draw(Ljava/awt/Graphics;IIII)V
+     5838055      0.042 us  nl.tudelft.jpacman.board.Board.getWidth()I
+     5356383      1.859 us  nl.tudelft.jpacman.ui.BoardPanel.render(Lnl/tudelft/jpacman/board/Square;Ljava/awt/Graphics;IIII)V
+     5265071      0.035 us  nl.tudelft.jpacman.board.Board.getHeight()I
+     4387771      0.109 us  nl.tudelft.jpacman.board.Direction.values()[Lnl/tudelft/jpacman/board/Direction;
+     3660146      0.042 us  nl.tudelft.jpacman.npc.ghost.Navigation$Node.getSquare()Lnl/tudelft/jpacman/board/Square;
+     3656789     92.366 us  nl.tudelft.jpacman.npc.ghost.Navigation.addNewTargets(Lnl/tudelft/jpacman/board/Unit;Ljava/util/List;Ljava/util/Set;Lnl/tudelft/jpacman/npc/ghost/Navigation$Node;Lnl/tudelft/jpacman/board/Square;)V
+
+== 4. Probabilita' che un metodo sia annotato
+
+Metodi annotati nelle partite:     1
+  nl.tudelft.jpacman.level.Level.move
+Metodi totali di JPacman:          176  (50 classi nl.tudelft.jpacman)
+Probabilita' = 1 / 176 * 100 = 0.568%
+Rispetto ai soli metodi invocati nelle partite (140): 0.714%
+
+== 5. fractested pesato: richieste di sessione su uno stato gia' testato
+
+Modalita' probabilita': gia' testato = lo stesso stato catturato ha gia' avuto una sessione prima nella stessa partita
+Richieste valutate: 3485 (69.7 per partita), scartate dalla coda: 0
+fractested pesato, su tutte le richieste:         0.0006   (1 - fractested = 0.9994)
+fractested pesato, sull'ultimo quarto di ogni partita: 0.0023   (1 - fractested = 0.9977)
+Media dei fractested pesati delle partite:        0.0003
+fractested uniforme (stati coperti / stati distinti, somma sulle partite): 0.0003
+Good-Turing, probabilita' che la prossima richiesta sia su uno stato mai visto: 0.9308
+
+partita    richieste  giaTestate fractested   ultimoQuarto    stati  coperti
+m01               51           0      0.000          0.000       50        0
+m02               42           0      0.000          0.000       40        0
+m03               45           0      0.000          0.000       43        0
+m04               72           0      0.000          0.000       72        0
+m05               49           0      0.000          0.000       48        0
+m06               35           0      0.000          0.000       35        0
+m07               53           0      0.000          0.000       51        0
+m08               55           0      0.000          0.000       52        0
+m09               48           0      0.000          0.000       47        0
+m10               57           0      0.000          0.000       56        0
+m11               72           0      0.000          0.000       69        0
+m12               20           0      0.000          0.000       20        0
+m13               39           0      0.000          0.000       39        0
+m14               36           0      0.000          0.000       35        0
+m15               64           0      0.000          0.000       64        0
+m16               70           0      0.000          0.000       68        0
+m17               63           0      0.000          0.000       63        0
+m18               85           0      0.000          0.000       81        0
+m19              110           0      0.000          0.000      107        0
+m20               49           0      0.000          0.000       48        0
+m21               72           0      0.000          0.000       72        0
+m22               30           0      0.000          0.000       29        0
+m23               68           0      0.000          0.000       68        0
+m24               60           0      0.000          0.000       60        0
+m25               96           0      0.000          0.000       91        0
+m26               95           0      0.000          0.000       88        0
+m27               39           0      0.000          0.000       35        0
+m28               61           0      0.000          0.000       60        0
+m29               64           0      0.000          0.000       63        0
+m30              101           0      0.000          0.000       93        0
+m31               28           0      0.000          0.000       28        0
+m32               82           0      0.000          0.000       79        0
+m33               44           0      0.000          0.000       43        0
+m34               57           0      0.000          0.000       57        0
+m35               55           0      0.000          0.000       50        0
+m36              183           0      0.000          0.000      180        0
+m37              152           0      0.000          0.000      150        0
+m38               60           0      0.000          0.000       49        0
+m39               52           0      0.000          0.000       52        0
+m40               58           0      0.000          0.000       50        0
+m41               61           0      0.000          0.000       60        0
+m42               56           0      0.000          0.000       56        0
+m43              126           0      0.000          0.000      122        0
+m44               74           0      0.000          0.000       71        0
+m45              112           0      0.000          0.000      106        0
+m46              116           2      0.017          0.069      110        1
+m47              110           0      0.000          0.000      105        0
+m48               42           0      0.000          0.000       40        0
+m49              116           0      0.000          0.000      111        0
+m50              100           0      0.000          0.000       96        0
+Richieste una per una, con fractested cumulato e su 20 richieste: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-121919_file-50_paralleli-4_fantasmi_p-0.01_jvm-unica_seed-42_k-16/tutti-fractested.csv

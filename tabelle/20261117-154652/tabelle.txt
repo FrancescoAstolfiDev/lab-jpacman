@@ -1,0 +1,29 @@
+== Costanti (thread in parallelo 4, stessa JVM, 50 partite per corsa, 0 corse, 0 partite riuscite)
+grandezza                                valore
+Thread in parallelo                           4
+Numero partite                               50
+Numero metodi annotati                         
+Numero totale di metodi invocati               
+Prob invocazione metodo annotato               
+lambda: Frequenza metodi/s                     
+Frequenza metodi annotati/s                    
+E(Tesecuzione): Tempo esecuzione metodo        
+Pt (tabella thread)                         0.2
+
+== Probabilita' (thread in parallelo 4, stessa JVM, 50 partite)
+Pt / p                                          p=0.2
+Tempo sessione invivo (ms)                           
+Numero di sessioni Invivo lanciate                   
+Sessioni per partita                                 
+Porzione di stati nuovi esplorati                    
+Richieste su stati nuovi (1-fractested pesato)       
+Partite riuscite                                     
+
+== Thread in parallelo (Pt=0.2, stessa JVM, 50 partite)
+p=0.2                          N=4
+Frequenza metodi/s                
+Frequenza metodi annotati/s       
+Tempo di sessione invivo (ms)     
+Partite riuscite                  
+
+Corse usate (chiave, directory di misure/, comando): /home/francesco_astolfi/tesi/lab-jpacman/tabelle/20261117-154652/corse.txt

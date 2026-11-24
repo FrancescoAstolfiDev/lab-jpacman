@@ -1,0 +1,7 @@
+Risultati in: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261117-154416_file-50_paralleli-4_fantasmi_p-0.2_jvm-unica
+Comando: ./lab-jpacman.sh fantasmi mosse=<file> p=0.2
+File: 50, partite in parallelo: 4, JVM: unica, ordine: numero. Risultati in: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261117-154416_file-50_paralleli-4_fantasmi_p-0.2_jvm-unica/fantasmi_jvm=unica_p=0.2.csv
+Sequenza: m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 m13 m14 m15 m16 m17 m18 m19 m20 m21 m22 m23 m24 m25 m26 m27 m28 m29 m30 m31 m32 m33 m34 m35 m36 m37 m38 m39 m40 m41 m42 m43 m44 m45 m46 m47 m48 m49 m50 
+File mancante: /home/francesco_astolfi/tesi/groucho/groucho-crochet/target/jre-inst/bin/java (vedi i prerequisiti in testa allo script)
+Interrotto: parametri rifiutati o server non attivo. Eseguiti 0, 0 gia' presenti
+Nessuna partita riuscita da misurare (esperimenti.sh: codice 1)

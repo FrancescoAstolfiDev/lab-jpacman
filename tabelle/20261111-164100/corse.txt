@@ -1,0 +1,3 @@
+p=0.0001 paralleli=1	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-164100_file-1_paralleli-1_gioco_p-0.0001_senza-fantasmi_seed-42	./misure.sh file=1 paralleli=1 gioco p=0.0001 senza-fantasmi seed=42
+p=1 paralleli=1	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-164200_file-1_paralleli-1_gioco_p-1_senza-fantasmi_seed-42	./misure.sh file=1 paralleli=1 gioco p=1 senza-fantasmi seed=42
+p=1 paralleli=2	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-164259_file-1_paralleli-2_gioco_p-1_senza-fantasmi_seed-42	./misure.sh file=1 paralleli=2 gioco p=1 senza-fantasmi seed=42

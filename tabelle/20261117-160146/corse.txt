@@ -1,0 +1,1 @@
+p=0.2 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261117-160146_file-50_paralleli-4_fantasmi_p-0.2_jvm-unica_k-100_seed-32	./misure.sh file=50 paralleli=4 fantasmi p=0.2 jvm=unica k=100 seed=32

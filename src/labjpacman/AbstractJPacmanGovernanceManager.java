@@ -1,21 +1,24 @@
 package labjpacman;
 
 import java.lang.reflect.Field;
-import java.util.Random;
 
-import it.cnr.iasi.saks.groucho.callback.SimpleGovernanceManager;
 import it.cnr.iasi.saks.groucho.common.Context;
-import it.cnr.iasi.saks.groucho.lsh.StateObserverLSH;
-import it.cnr.iasi.saks.groucho.lsh.rest_client.StateObserverRestClientFactory;
+import it.cnr.iasi.saks.groucho.gm_history.GovernanceManagerQueuedByHistory;
 import nl.tudelft.jpacman.board.Board;
 import nl.tudelft.jpacman.board.Square;
 import nl.tudelft.jpacman.level.Level;
 
 /**
- * Base dei governance manager di JPacman: le sottoclassi costruiscono lo stato, e la suite si
- * attiva in uno di due modi. Di default solo se groucho-lsh-rest considera nuovo lo stato; con la
- * proprieta' di sistema labjpacman.activation.probability, invece, con quella probabilita' a ogni
- * chiamata valutata, indipendentemente dallo stato e senza contattare il server.
+ * Base dei governance manager di JPacman. Le sottoclassi costruiscono lo stato; il resto viene
+ * da GovernanceManagerQueuedByHistory di groucho-lab:
+ *  - attivazione: di default solo se groucho-lsh-rest considera nuovo lo stato; con una
+ *    probabilita' p, invece, con probabilita' p a ogni chiamata valutata, senza contattare il server;
+ *  - coda: le richieste che arrivano mentre e' in corso una sessione vengono accodate (al massimo k)
+ *    invece di essere scartate.
+ * I parametri arrivano da lab-jpacman.sh come proprieta' di sistema:
+ * groucho.lab.governance.activation.probability, groucho.lab.governance.activation.seed,
+ * groucho.lab.governance.queue.size.
+ *
  * Lo stato non viene dallo StateCarver perche' le coordinate non sono un campo: Square non conosce
  * la propria posizione.
  *
@@ -24,46 +27,30 @@ import nl.tudelft.jpacman.level.Level;
  * di Level: i metodi agganciati non lo possiedono ancora, e senza di esso il rollback di CROCHET
  * potrebbe annullare le mosse fatte da altri thread durante la sessione.
  *
- * Le suite possono chiamare i metodi agganciati: quelle chiamate non aprono un'altra sessione.
- * GROUCHO non le esclude da solo: il blocco della sessione e' rientrante, e la chiamata annidata
- * lo rilascerebbe uscendo.
+ * Le suite possono chiamare i metodi agganciati: quelle chiamate non aprono un'altra sessione,
+ * perche' GovernanceManagerQueuedByHistory ignora le richieste del thread che sta servendo la coda.
  */
-public abstract class AbstractJPacmanGovernanceManager extends SimpleGovernanceManager {
-
-	private static final String PROBABILITY_PROPERTY = "labjpacman.activation.probability";
-	private static final String SEED_PROPERTY = "labjpacman.activation.seed";
-
-	private static final ThreadLocal<Boolean> IN_SESSION = ThreadLocal.withInitial(() -> false);
-
-	private final Double probability;
-	private final Random random;
-	private final StateObserverLSH obsLSH;
-	private String state;
+public abstract class AbstractJPacmanGovernanceManager extends GovernanceManagerQueuedByHistory {
 
 	protected AbstractJPacmanGovernanceManager() {
-		String value = System.getProperty(PROBABILITY_PROPERTY);
-		this.probability = value == null ? null : Double.valueOf(value);
-		String seed = System.getProperty(SEED_PROPERTY);
-		this.random = seed == null ? new Random() : new Random(Long.parseLong(seed));
-		this.obsLSH = value == null ? new StateObserverRestClientFactory().getStateObserverLSH() : null;
+		super();
 	}
 
 	/** @return il prefisso delle righe stampate da questo manager. */
+	@Override
 	protected abstract String tag();
 
 	/** @return il livello del metodo intercettato. */
 	protected abstract Level level(Context context);
 
 	/** @return lo stato da valutare, oppure null se questa chiamata non va valutata. */
+	@Override
 	protected abstract String carveState(Context context);
 
 	@Override
-	public void runInvivoTestingSession(Context context) {
+	protected void executeSession(Context context) {
 		if (context == null) {
-			super.runInvivoTestingSession(context);
-			return;
-		}
-		if (IN_SESSION.get()) {
+			super.executeSession(context);
 			return;
 		}
 		Context noPause = new Context(context.getInstrumentedObject(), context.getInstrumentedClassName(),
@@ -71,54 +58,52 @@ public abstract class AbstractJPacmanGovernanceManager extends SimpleGovernanceM
 				false, context.getMaxCarvingDepth());
 		noPause.setOtherReferencesInContext(context.getOtherReferencesInContext());
 
-		IN_SESSION.set(true);
+		// Con piu' partite nella stessa JVM l'output della sessione va alla partita che l'ha chiesta,
+		// anche se a servirla e' il thread di un'altra partita
+		Level level = level(context);
+		Integer previous = Partite.sessionStart(level);
 		try {
-			synchronized (moveLock(level(context))) {
-				super.runInvivoTestingSession(noPause);
+			synchronized (moveLock(level)) {
+				super.executeSession(noPause);
 			}
 		} finally {
-			IN_SESSION.set(false);
+			Partite.sessionEnd(previous);
 		}
+	}
+
+	/**
+	 * Punto d'ingresso della callback di GROUCHO (CrochetMethodVisitor.invokeCallback), eseguito dal
+	 * thread che chiama il metodo annotato prima del corpo del metodo. GovernanceManagerQueuedByHistory
+	 * accoda qui ogni richiesta e la valuta solo quando la serve: il filtro di shouldEvaluate va quindi
+	 * applicato prima, altrimenti le invocazioni escluse (per esempio le mosse di Pac-Man) entrano
+	 * comunque nella coda e aspettano dietro le sessioni.
+	 * Una chiamata scartata qui prosegue direttamente nel metodo annotato.
+	 */
+	@Override
+	public void runInvivoTestingSession(Context context) {
+		if (context != null && !shouldEvaluate(context)) {
+			return;
+		}
+		super.runInvivoTestingSession(context);
+	}
+
+	/**
+	 * @return false se questa invocazione non va valutata, indipendentemente dallo stato.
+	 * Chiamato prima della coda (runInvivoTestingSession): un false lascia proseguire la chiamata
+	 * senza accodarla. Il default e' true; le sottoclassi che devono filtrare per tipo di invocatore
+	 * lo sovrascrivono.
+	 */
+	protected boolean shouldEvaluate(Context context) {
+		return true;
 	}
 
 	@Override
 	public boolean evaluateActivation(Context context) {
 		// Le mosse vengono richieste anche a gioco fermo, quando non hanno alcun effetto
-		if (context == null || !level(context).isInProgress()) {
+		if (context == null || !level(context).isInProgress() || !shouldEvaluate(context)) {
 			return false;
 		}
-		try {
-			this.state = carveState(context);
-			if (this.state == null) {
-				return false;
-			}
-			if (this.probability != null) {
-				boolean activated = this.random.nextDouble() < this.probability;
-				System.out.println(tag() + "stato: " + this.state + " -> attivata: " + activated
-						+ " (p=" + this.probability + ")");
-				return activated;
-			}
-			boolean isUnknown = this.obsLSH.isStateUnknown(this.state);
-			System.out.println(tag() + "stato: " + this.state + " -> nuovo: " + isUnknown);
-			return isUnknown;
-		} catch (Exception e) {
-			// server non raggiungibile o errore: nessuna sessione in-vivo
-			System.out.println(tag() + "errore verso il server: " + e);
-			return false;
-		}
-	}
-
-	@Override
-	protected void doInvivoTestingSession(Context context) {
-		super.doInvivoTestingSession(context);
-		if (this.obsLSH == null) {
-			return;
-		}
-		try {
-			this.obsLSH.markState(this.state);
-		} catch (Exception e) {
-			throw new RuntimeException(e);
-		}
+		return super.evaluateActivation(context);
 	}
 
 	protected int[] findTile(Board board, Square square) {

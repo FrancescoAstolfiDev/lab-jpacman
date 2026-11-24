@@ -1,0 +1,10 @@
+grandezza,valore
+Thread in parallelo,4
+Numero partite,50
+Numero metodi annotati,
+Numero totale di metodi invocati,
+Prob invocazione metodo annotato,
+lambda: Frequenza metodi/s,
+Frequenza metodi annotati/s,
+E(Tesecuzione): Tempo esecuzione metodo,
+Pt (tabella thread),0.2

@@ -1,0 +1,167 @@
+Risultati in: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261115-215522_file-50_paralleli-1_fantasmi_p-0.2
+Comando: ./lab-jpacman.sh fantasmi mosse=<file> p=0.2
+File: 50, partite in parallelo: 1, JVM: distinte, ordine: numero. Risultati in: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261115-215522_file-50_paralleli-1_fantasmi_p-0.2/fantasmi_p=0.2.csv
+Sequenza: m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 m13 m14 m15 m16 m17 m18 m19 m20 m21 m22 m23 m24 m25 m26 m27 m28 m29 m30 m31 m32 m33 m34 m35 m36 m37 m38 m39 m40 m41 m42 m43 m44 m45 m46 m47 m48 m49 m50 
+[1/50] m01 ok 30s mosse=88/378 score=180 vivo=false tempoInMoveMs=660.0 mediaPerMossaMs=7.50 stati=117 suite=24 test-falliti=0 errori=0
+[2/50] m02 ok 22s mosse=31/368 score=310 vivo=false tempoInMoveMs=223.8 mediaPerMossaMs=7.22 stati=44 suite=9 test-falliti=0 errori=0
+[3/50] m03 ok 23s mosse=34/441 score=330 vivo=false tempoInMoveMs=428.4 mediaPerMossaMs=12.60 stati=41 suite=11 test-falliti=1 errori=0
+[4/50] m04 ok 27s mosse=65/375 score=630 vivo=false tempoInMoveMs=107.7 mediaPerMossaMs=1.66 stati=86 suite=16 test-falliti=0 errori=0
+[5/50] m05 ok 24s mosse=41/471 score=340 vivo=false tempoInMoveMs=145.9 mediaPerMossaMs=3.56 stati=59 suite=13 test-falliti=4 errori=0
+[6/50] m06 ok 26s mosse=66/363 score=470 vivo=false tempoInMoveMs=322.3 mediaPerMossaMs=4.88 stati=97 suite=15 test-falliti=0 errori=0
+[7/50] m07 ok 25s mosse=40/197 score=260 vivo=false tempoInMoveMs=278.6 mediaPerMossaMs=6.97 stati=52 suite=15 test-falliti=1 errori=0
+[8/50] m08 ok 24s mosse=43/72 score=270 vivo=false tempoInMoveMs=279.5 mediaPerMossaMs=6.50 stati=63 suite=21 test-falliti=2 errori=0
+[9/50] m09 ok 24s mosse=40/182 score=50 vivo=false tempoInMoveMs=204.2 mediaPerMossaMs=5.10 stati=60 suite=9 test-falliti=0 errori=0
+[10/50] m10 ok 25s mosse=48/66 score=260 vivo=false tempoInMoveMs=119.2 mediaPerMossaMs=2.48 stati=58 suite=5 test-falliti=0 errori=0
+[11/50] m11 ok 27s mosse=68/157 score=170 vivo=false tempoInMoveMs=388.5 mediaPerMossaMs=5.71 stati=98 suite=19 test-falliti=13 errori=0
+[12/50] m12 ok 21s mosse=13/108 score=60 vivo=false tempoInMoveMs=101.6 mediaPerMossaMs=7.82 stati=20 suite=4 test-falliti=0 errori=0
+[13/50] m13 ok 22s mosse=28/185 score=160 vivo=false tempoInMoveMs=152.2 mediaPerMossaMs=5.44 stati=41 suite=8 test-falliti=0 errori=0
+[14/50] m14 ok 23s mosse=31/104 score=170 vivo=false tempoInMoveMs=125.0 mediaPerMossaMs=4.03 stati=44 suite=11 test-falliti=0 errori=0
+[15/50] m15 ok 25s mosse=47/74 score=60 vivo=false tempoInMoveMs=411.8 mediaPerMossaMs=8.76 stati=67 suite=19 test-falliti=0 errori=0
+[16/50] m16 ok 26s mosse=65/182 score=440 vivo=false tempoInMoveMs=128.6 mediaPerMossaMs=1.98 stati=94 suite=15 test-falliti=0 errori=0
+[17/50] m17 ok 26s mosse=57/203 score=450 vivo=false tempoInMoveMs=185.6 mediaPerMossaMs=3.26 stati=76 suite=17 test-falliti=0 errori=0
+[18/50] m18 ok 26s mosse=67/200 score=510 vivo=false tempoInMoveMs=327.2 mediaPerMossaMs=4.88 stati=89 suite=22 test-falliti=1 errori=0
+[19/50] m19 ok 26s mosse=67/103 score=400 vivo=false tempoInMoveMs=277.6 mediaPerMossaMs=4.14 stati=98 suite=12 test-falliti=0 errori=0
+[20/50] m20 ok 24s mosse=43/288 score=410 vivo=false tempoInMoveMs=158.4 mediaPerMossaMs=3.68 stati=60 suite=17 test-falliti=0 errori=0
+[21/50] m21 ok 29s mosse=90/123 score=380 vivo=false tempoInMoveMs=328.8 mediaPerMossaMs=3.65 stati=104 suite=15 test-falliti=0 errori=0
+[22/50] m22 ok 28s mosse=76/76 score=370 vivo=true tempoInMoveMs=266.8 mediaPerMossaMs=3.51 stati=112 suite=28 test-falliti=0 errori=0
+[23/50] m23 ok 24s mosse=46/143 score=310 vivo=false tempoInMoveMs=130.6 mediaPerMossaMs=2.84 stati=67 suite=13 test-falliti=0 errori=0
+[24/50] m24 ok 25s mosse=51/102 score=310 vivo=false tempoInMoveMs=123.2 mediaPerMossaMs=2.42 stati=72 suite=14 test-falliti=0 errori=0
+[25/50] m25 ok 27s mosse=69/168 score=320 vivo=false tempoInMoveMs=115.5 mediaPerMossaMs=1.67 stati=91 suite=20 test-falliti=0 errori=0
+[26/50] m26 ok 28s mosse=77/277 score=280 vivo=false tempoInMoveMs=244.8 mediaPerMossaMs=3.18 stati=103 suite=21 test-falliti=4 errori=0
+[27/50] m27 ok 22s mosse=31/169 score=120 vivo=false tempoInMoveMs=161.1 mediaPerMossaMs=5.20 stati=45 suite=9 test-falliti=0 errori=0
+[28/50] m28 ok 23s mosse=35/156 score=70 vivo=false tempoInMoveMs=75.9 mediaPerMossaMs=2.17 stati=49 suite=7 test-falliti=0 errori=0
+[29/50] m29 ok 26s mosse=49/196 score=260 vivo=false tempoInMoveMs=228.9 mediaPerMossaMs=4.67 stati=58 suite=10 test-falliti=1 errori=0
+[30/50] m30 ok 29s mosse=89/164 score=260 vivo=false tempoInMoveMs=260.6 mediaPerMossaMs=2.93 stati=121 suite=22 test-falliti=0 errori=0
+[31/50] m31 ok 24s mosse=35/167 score=130 vivo=false tempoInMoveMs=367.8 mediaPerMossaMs=10.51 stati=50 suite=10 test-falliti=0 errori=0
+[32/50] m32 ok 27s mosse=67/147 score=360 vivo=false tempoInMoveMs=185.3 mediaPerMossaMs=2.77 stati=101 suite=25 test-falliti=2 errori=0
+[33/50] m33 ok 25s mosse=52/129 score=170 vivo=false tempoInMoveMs=269.0 mediaPerMossaMs=5.17 stati=76 suite=13 test-falliti=0 errori=0
+[34/50] m34 ok 24s mosse=39/230 score=160 vivo=false tempoInMoveMs=382.0 mediaPerMossaMs=9.80 stati=46 suite=10 test-falliti=0 errori=0
+[35/50] m35 ok 25s mosse=54/137 score=140 vivo=false tempoInMoveMs=303.6 mediaPerMossaMs=5.62 stati=67 suite=18 test-falliti=2 errori=0
+[36/50] m36 ok 23s mosse=31/144 score=200 vivo=false tempoInMoveMs=303.6 mediaPerMossaMs=9.79 stati=46 suite=9 test-falliti=0 errori=0
+[37/50] m37 ok 25s mosse=53/128 score=150 vivo=false tempoInMoveMs=200.2 mediaPerMossaMs=3.78 stati=66 suite=16 test-falliti=0 errori=0
+[38/50] m38 ok 25s mosse=44/92 score=190 vivo=false tempoInMoveMs=173.1 mediaPerMossaMs=3.93 stati=52 suite=11 test-falliti=9 errori=0
+[39/50] m39 ok 24s mosse=35/99 score=50 vivo=false tempoInMoveMs=126.2 mediaPerMossaMs=3.60 stati=52 suite=6 test-falliti=0 errori=0
+[40/50] m40 ok 24s mosse=43/115 score=60 vivo=false tempoInMoveMs=122.5 mediaPerMossaMs=2.85 stati=64 suite=9 test-falliti=9 errori=0
+[41/50] m41 ok 25s mosse=53/158 score=80 vivo=false tempoInMoveMs=209.3 mediaPerMossaMs=3.95 stati=63 suite=9 test-falliti=0 errori=0
+[42/50] m42 ok 25s mosse=51/78 score=90 vivo=false tempoInMoveMs=128.9 mediaPerMossaMs=2.53 stati=70 suite=25 test-falliti=0 errori=0
+[43/50] m43 ok 30s mosse=105/105 score=870 vivo=true tempoInMoveMs=221.0 mediaPerMossaMs=2.10 stati=130 suite=25 test-falliti=0 errori=0
+[44/50] m44 ok 25s mosse=63/113 score=390 vivo=false tempoInMoveMs=115.0 mediaPerMossaMs=1.82 stati=91 suite=19 test-falliti=1 errori=0
+[45/50] m45 ok 24s mosse=43/90 score=130 vivo=false tempoInMoveMs=342.4 mediaPerMossaMs=7.96 stati=50 suite=9 test-falliti=0 errori=0
+[46/50] m46 ok 30s mosse=94/94 score=820 vivo=true tempoInMoveMs=128.1 mediaPerMossaMs=1.36 stati=132 suite=28 test-falliti=0 errori=0
+[47/50] m47 ok 30s mosse=95/95 score=810 vivo=true tempoInMoveMs=146.8 mediaPerMossaMs=1.54 stati=116 suite=29 test-falliti=0 errori=0
+[48/50] m48 ok 24s mosse=35/113 score=310 vivo=false tempoInMoveMs=341.9 mediaPerMossaMs=9.77 stati=48 suite=7 test-falliti=0 errori=0
+[49/50] m49 ok 22s mosse=28/90 score=190 vivo=false tempoInMoveMs=173.4 mediaPerMossaMs=6.19 stati=34 suite=5 test-falliti=1 errori=0
+[50/50] m50 ok 25s mosse=44/84 score=440 vivo=false tempoInMoveMs=214.3 mediaPerMossaMs=4.87 stati=52 suite=10 test-falliti=0 errori=0
+Finito: 50 eseguiti, 0 gia' presenti
+Misure: ./esperimenti.sh file=50 paralleli=1 fantasmi p=0.2
+Partite misurate: 50 (m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 m13 m14 m15 m16 m17 m18 m19 m20 m21 m22 m23 m24 m25 m26 m27 m28 m29 m30 m31 m32 m33 m34 m35 m36 m37 m38 m39 m40 m41 m42 m43 m44 m45 m46 m47 m48 m49 m50)
+Misure di ogni partita: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261115-215522_file-50_paralleli-1_fantasmi_p-0.2/partite.csv
+
+== 1. Flusso di invocazione dei metodi per thread (medie per partita)
+
+thread                       partite     chiamate  attivo_s   chiamate/s inSessione  metodo piu' chiamato
+pool-4-thread-1                   50      1135628       5.3     212696.2     118126  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+AWT-EventQueue-1                  50       454845       5.6      81728.8          0  nl.tudelft.jpacman.sprite.ImageSprite.draw(Ljava/awt/Graphics;IIII)V
+pool-3-thread-1                   50       159890       5.3      29965.6     212325  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-5-thread-1                   50       116399       5.3      21980.6     186435  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-2-thread-1                   50       112800       5.3      21201.0     196393  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-1                         50        81064       5.6      14448.6       1775  nl.tudelft.jpacman.board.Board.getHeight()I
+main                              50        13497       8.5       1589.7          0  nl.tudelft.jpacman.board.Direction.getDeltaX()I
+pool-1-thread-1                   50          565       5.6        100.4          0  nl.tudelft.jpacman.level.Player.getScore()I
+
+Thread che hanno invocato metodi del gioco: 8.0 per partita
+Thread attivi in parallelo, per secondo di partita: media 5.46, massimo 8 (su 450 secondi)
+Serie per secondo (partita,thread,secondo,chiamate): /home/francesco_astolfi/tesi/lab-jpacman/misure/20261115-215522_file-50_paralleli-1_fantasmi_p-0.2/tutti-flusso.csv
+
+== 2. Durata delle sessioni in-vivo
+
+Sessioni: 734 (14.7 per partita)  media: 25.333 ms  minima: 3.572 ms  massima: 363.121 ms
+
+== 3. Tempo medio di esecuzione di un metodo di JPacman
+
+Su tutte le invocazioni:              10.160 us  (103734337 invocazioni, 140 metodi diversi)
+Escludendo i metodi annotati:         9.705 us  (103728063 invocazioni)
+Mediana dei tempi medi dei metodi:    39.611 us  (meta' dei metodi dura in media meno di cosi')
+
+Metodi piu' invocati (chiamate, tempo medio):
+    36020778      0.104 us  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+     9025323      0.120 us  nl.tudelft.jpacman.board.Direction.values()[Lnl/tudelft/jpacman/board/Direction;
+     8880809      0.210 us  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+     8270468      0.037 us  nl.tudelft.jpacman.npc.ghost.Navigation$Node.getSquare()Lnl/tudelft/jpacman/board/Square;
+     8266856     10.133 us  nl.tudelft.jpacman.npc.ghost.Navigation.addNewTargets(Lnl/tudelft/jpacman/board/Unit;Ljava/util/List;Ljava/util/Set;Lnl/tudelft/jpacman/npc/ghost/Navigation$Node;Lnl/tudelft/jpacman/board/Square;)V
+     8137101      0.061 us  nl.tudelft.jpacman.board.Board.squareAt(II)Lnl/tudelft/jpacman/board/Square;
+     5192466      0.044 us  nl.tudelft.jpacman.board.Board.getHeight()I
+     4465252      2.177 us  nl.tudelft.jpacman.sprite.ImageSprite.draw(Ljava/awt/Graphics;IIII)V
+     3722848      0.111 us  nl.tudelft.jpacman.board.Board.getWidth()I
+     3332217      3.724 us  nl.tudelft.jpacman.ui.BoardPanel.render(Lnl/tudelft/jpacman/board/Square;Ljava/awt/Graphics;IIII)V
+
+== 4. Probabilita' che un metodo sia annotato
+
+Metodi annotati nelle partite:     1
+  nl.tudelft.jpacman.level.Level.move
+Metodi totali di JPacman:          176  (50 classi nl.tudelft.jpacman)
+Probabilita' = 1 / 176 * 100 = 0.568%
+Rispetto ai soli metodi invocati nelle partite (140): 0.714%
+
+== 5. fractested pesato: richieste di sessione su uno stato gia' testato
+
+Modalita' probabilita': gia' testato = lo stesso stato catturato ha gia' avuto una sessione prima nella stessa partita
+Richieste valutate: 3592 (71.8 per partita), scartate dalla coda: 0
+fractested pesato, su tutte le richieste:         0.0507   (1 - fractested = 0.9493)
+fractested pesato, sull'ultimo quarto di ogni partita: 0.0372   (1 - fractested = 0.9628)
+Media dei fractested pesati delle partite:        0.0550
+fractested uniforme (stati coperti / stati distinti, somma sulle partite): 0.2117
+Good-Turing, probabilita' che la prossima richiesta sia su uno stato mai visto: 0.8608
+
+partita    richieste  giaTestate fractested   ultimoQuarto    stati  coperti
+m01              117           5      0.043          0.033      109       22
+m02               44           3      0.068          0.182       40        8
+m03               41           3      0.073          0.000       38       10
+m04               86           6      0.070          0.045       78       16
+m05               59           4      0.068          0.133       51       12
+m06               97           7      0.072          0.040       90       14
+m07               52           5      0.096          0.000       46       14
+m08               63           5      0.079          0.062       57       21
+m09               60           2      0.033          0.000       58        9
+m10               58           1      0.017          0.000       57        5
+m11               98           4      0.041          0.000       81       19
+m12               20           1      0.050          0.000       18        4
+m13               41           1      0.024          0.000       40        8
+m14               44           3      0.068          0.000       41       11
+m15               67           3      0.045          0.000       63       18
+m16               94           4      0.043          0.083       89       15
+m17               76           4      0.053          0.053       72       16
+m18               89           4      0.045          0.043       83       22
+m19               98           2      0.020          0.000       95       12
+m20               60           4      0.067          0.000       56       17
+m21              104           2      0.019          0.000       96       15
+m22              112           6      0.054          0.036      106       27
+m23               67           3      0.045          0.059       64       13
+m24               72           2      0.028          0.000       69       14
+m25               91           4      0.044          0.000       86       19
+m26              103           6      0.058          0.038       91       20
+m27               45           6      0.133          0.083       38        8
+m28               49           3      0.061          0.000       46        7
+m29               58           4      0.069          0.000       48        9
+m30              121           7      0.058          0.097      112       22
+m31               50           2      0.040          0.000       48       10
+m32              101           3      0.030          0.000       94       25
+m33               76           4      0.053          0.053       70       11
+m34               46           7      0.152          0.167       38        9
+m35               67           8      0.119          0.176       58       16
+m36               46           1      0.022          0.000       45        9
+m37               66           3      0.045          0.000       63       14
+m38               52           8      0.154          0.308       40       10
+m39               52           2      0.038          0.077       49        6
+m40               64           3      0.047          0.062       53        8
+m41               63           2      0.032          0.000       59        9
+m42               70           5      0.071          0.111       65       22
+m43              130           3      0.023          0.030      127       25
+m44               91           2      0.022          0.000       87       18
+m45               50           3      0.060          0.000       47        9
+m46              132           5      0.038          0.000      125       27
+m47              116           1      0.009          0.000      114       29
+m48               48           2      0.042          0.000       46        6
+m49               34           3      0.088          0.000       30        4
+m50               52           1      0.019          0.000       50       10
+Richieste una per una, con fractested cumulato e su 20 richieste: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261115-215522_file-50_paralleli-1_fantasmi_p-0.2/tutti-fractested.csv

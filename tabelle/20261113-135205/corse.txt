@@ -1,0 +1,14 @@
+p=0.0001 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-135205_file-50_paralleli-4_fantasmi_p-0.0001_jvm-unica_seed-42_k-16	./misure.sh file=50 paralleli=4 fantasmi p=0.0001 jvm=unica seed=42 k=16
+p=0.001 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-135448_file-50_paralleli-4_fantasmi_p-0.001_jvm-unica_seed-42_k-16	./misure.sh file=50 paralleli=4 fantasmi p=0.001 jvm=unica seed=42 k=16
+p=0.01 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-135725_file-50_paralleli-4_fantasmi_p-0.01_jvm-unica_seed-42_k-16	./misure.sh file=50 paralleli=4 fantasmi p=0.01 jvm=unica seed=42 k=16
+p=0.1 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-140004_file-50_paralleli-4_fantasmi_p-0.1_jvm-unica_seed-42_k-16	./misure.sh file=50 paralleli=4 fantasmi p=0.1 jvm=unica seed=42 k=16
+p=0.2 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-140332_file-50_paralleli-4_fantasmi_p-0.2_jvm-unica_seed-42_k-16	./misure.sh file=50 paralleli=4 fantasmi p=0.2 jvm=unica seed=42 k=16
+p=0.5 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-140830_file-50_paralleli-4_fantasmi_p-0.5_jvm-unica_seed-42_k-16	./misure.sh file=50 paralleli=4 fantasmi p=0.5 jvm=unica seed=42 k=16
+p=0.6 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-141456_file-50_paralleli-4_fantasmi_p-0.6_jvm-unica_seed-42_k-16	./misure.sh file=50 paralleli=4 fantasmi p=0.6 jvm=unica seed=42 k=16
+p=0.7 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-142112_file-50_paralleli-4_fantasmi_p-0.7_jvm-unica_seed-42_k-16	./misure.sh file=50 paralleli=4 fantasmi p=0.7 jvm=unica seed=42 k=16
+p=0.8 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-142824_file-50_paralleli-4_fantasmi_p-0.8_jvm-unica_seed-42_k-16	./misure.sh file=50 paralleli=4 fantasmi p=0.8 jvm=unica seed=42 k=16
+p=0.9 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-143740_file-50_paralleli-4_fantasmi_p-0.9_jvm-unica_seed-42_k-16	./misure.sh file=50 paralleli=4 fantasmi p=0.9 jvm=unica seed=42 k=16
+p=1 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-144834_file-50_paralleli-4_fantasmi_p-1_jvm-unica_seed-42_k-16	./misure.sh file=50 paralleli=4 fantasmi p=1 jvm=unica seed=42 k=16
+p=0.2 paralleli=1	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-145806_file-50_paralleli-1_fantasmi_p-0.2_jvm-unica_seed-42_k-16	./misure.sh file=50 paralleli=1 fantasmi p=0.2 jvm=unica seed=42 k=16
+p=0.2 paralleli=2	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-150510_file-50_paralleli-2_fantasmi_p-0.2_jvm-unica_seed-42_k-16	./misure.sh file=50 paralleli=2 fantasmi p=0.2 jvm=unica seed=42 k=16
+p=0.2 paralleli=3	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-151010_file-50_paralleli-3_fantasmi_p-0.2_jvm-unica_seed-42_k-16	./misure.sh file=50 paralleli=3 fantasmi p=0.2 jvm=unica seed=42 k=16

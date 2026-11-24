@@ -1,0 +1,5 @@
+p=0.2,N=1,N=2,N=3,N=4
+Frequenza metodi/s,151576.3,126458.5,94645.1,63158.0
+Frequenza metodi annotati/s,21.240,18.826,15.340,10.621
+Tempo di sessione invivo (ms),69.968,101.429,144.219,242.480
+Partite riuscite,50,50,50,50

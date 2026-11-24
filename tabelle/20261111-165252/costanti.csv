@@ -1,0 +1,10 @@
+grandezza,valore
+Thread in parallelo,4
+Numero partite,50
+Numero metodi annotati,1
+Numero totale di metodi invocati,139
+Prob invocazione metodo annotato,0.719%
+lambda: Frequenza metodi/s,306936.0
+Frequenza metodi annotati/s,21.262
+E(Tesecuzione): Tempo esecuzione metodo,18.844 us
+Pt (tabella thread),0.2

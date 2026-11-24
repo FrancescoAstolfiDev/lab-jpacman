@@ -1,0 +1,29 @@
+== Costanti (thread in parallelo 4, 50 partite per corsa, 11 corse, 550 partite riuscite)
+grandezza                                   valore
+Thread in parallelo                              4
+Numero partite                                  50
+Numero metodi annotati                           1
+Numero totale di metodi invocati               139
+Prob invocazione metodo annotato            0.719%
+lambda: Frequenza metodi/s                306936.0
+Frequenza metodi annotati/s                 21.262
+E(Tesecuzione): Tempo esecuzione metodo  18.844 us
+Pt (tabella thread)                            0.2
+
+== Probabilita' (thread in parallelo 4, 50 partite)
+Pt / p                                          p=0.0001  p=0.001  p=0.01    p=0.1   p=0.2   p=0.5   p=0.6   p=0.7   p=0.8   p=0.9     p=1
+Tempo sessione invivo (ms)                                                 103.193  49.590  30.709  27.279  34.684  30.417  29.144  24.386
+Numero di sessioni Invivo lanciate                     0        0       0      143     491    1853    2364    2471    3084    3456    3987
+Sessioni per partita                                0.00     0.00    0.00     2.86    9.82   37.06   47.28   49.42   61.68   69.12   79.74
+Porzione di stati nuovi esplorati                 0.0000   0.0000  0.0000   0.0420  0.1393  0.5183  0.6207  0.7267  0.8008  0.9264  1.0000
+Richieste su stati nuovi (1-fractested pesato)    1.0000   1.0000  1.0000   0.9754  0.9433  0.8938  0.8784  0.8357  0.8253  0.7951  0.8044
+Partite riuscite                                      50       50      50       50      50      50      50      50      50      50      50
+
+== Thread in parallelo (Pt=0.2, 50 partite)
+p=0.2                               N=1       N=2       N=3       N=4
+Frequenza metodi/s             384546.3  354743.0  341339.2  304827.6
+Frequenza metodi annotati/s      23.662    23.224    22.664    21.970
+Tempo di sessione invivo (ms)    24.652    33.795    36.295    49.590
+Partite riuscite                     50        50        50        50
+
+Corse usate (chiave, directory di misure/, comando): /home/francesco_astolfi/tesi/lab-jpacman/tabelle/20261111-165252/corse.txt

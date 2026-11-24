@@ -1,0 +1,29 @@
+== Costanti (thread in parallelo 1, 1 partite per corsa, 2 corse, 2 partite riuscite)
+grandezza                                  valore
+Thread in parallelo                             1
+Numero partite                                  1
+Numero metodi annotati                          1
+Numero totale di metodi invocati              109
+Prob invocazione metodo annotato           0.917%
+lambda: Frequenza metodi/s                97474.6
+Frequenza metodi annotati/s                 9.831
+E(Tesecuzione): Tempo esecuzione metodo  3.047 us
+Pt (tabella thread)                             1
+
+== Probabilita' (thread in parallelo 1, 1 partite)
+Pt / p                                          p=0.0001     p=1
+Tempo sessione invivo (ms)                                 1.535
+Numero di sessioni Invivo lanciate                     0     378
+Sessioni per partita                                0.00  378.00
+Porzione di stati nuovi esplorati                 0.0000  1.0000
+Richieste su stati nuovi (1-fractested pesato)    1.0000  0.7725
+Partite riuscite                                       1       1
+
+== Thread in parallelo (Pt=1, 1 partite)
+p=1                                N=1      N=2
+Frequenza metodi/s             97211.7  97264.4
+Frequenza metodi annotati/s      9.737    9.724
+Tempo di sessione invivo (ms)    1.535    1.554
+Partite riuscite                     1        1
+
+Corse usate (chiave, directory di misure/, comando): /home/francesco_astolfi/tesi/lab-jpacman/tabelle/20261111-164100/corse.txt

@@ -1,0 +1,14 @@
+p=0.0001 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-165252_file-50_paralleli-4_fantasmi_p-0.0001_seed-42_k-10	./misure.sh file=50 paralleli=4 fantasmi p=0.0001 seed=42 k=10
+p=0.001 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-170006_file-50_paralleli-4_fantasmi_p-0.001_seed-42_k-10	./misure.sh file=50 paralleli=4 fantasmi p=0.001 seed=42 k=10
+p=0.01 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-170732_file-50_paralleli-4_fantasmi_p-0.01_seed-42_k-10	./misure.sh file=50 paralleli=4 fantasmi p=0.01 seed=42 k=10
+p=0.1 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-171459_file-50_paralleli-4_fantasmi_p-0.1_seed-42_k-10	./misure.sh file=50 paralleli=4 fantasmi p=0.1 seed=42 k=10
+p=0.2 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-172238_file-50_paralleli-4_fantasmi_p-0.2_seed-42_k-10	./misure.sh file=50 paralleli=4 fantasmi p=0.2 seed=42 k=10
+p=0.5 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-173017_file-50_paralleli-4_fantasmi_p-0.5_seed-42_k-10	./misure.sh file=50 paralleli=4 fantasmi p=0.5 seed=42 k=10
+p=0.6 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-173759_file-50_paralleli-4_fantasmi_p-0.6_seed-42_k-10	./misure.sh file=50 paralleli=4 fantasmi p=0.6 seed=42 k=10
+p=0.7 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-174554_file-50_paralleli-4_fantasmi_p-0.7_seed-42_k-10	./misure.sh file=50 paralleli=4 fantasmi p=0.7 seed=42 k=10
+p=0.8 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-175453_file-50_paralleli-4_fantasmi_p-0.8_seed-42_k-10	./misure.sh file=50 paralleli=4 fantasmi p=0.8 seed=42 k=10
+p=0.9 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-180331_file-50_paralleli-4_fantasmi_p-0.9_seed-42_k-10	./misure.sh file=50 paralleli=4 fantasmi p=0.9 seed=42 k=10
+p=1 paralleli=4	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-181143_file-50_paralleli-4_fantasmi_p-1_seed-42_k-10	./misure.sh file=50 paralleli=4 fantasmi p=1 seed=42 k=10
+p=0.2 paralleli=1	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-181946_file-50_paralleli-1_fantasmi_p-0.2_seed-42_k-10	./misure.sh file=50 paralleli=1 fantasmi p=0.2 seed=42 k=10
+p=0.2 paralleli=2	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-184126_file-50_paralleli-2_fantasmi_p-0.2_seed-42_k-10	./misure.sh file=50 paralleli=2 fantasmi p=0.2 seed=42 k=10
+p=0.2 paralleli=3	/home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-185335_file-50_paralleli-3_fantasmi_p-0.2_seed-42_k-10	./misure.sh file=50 paralleli=3 fantasmi p=0.2 seed=42 k=10

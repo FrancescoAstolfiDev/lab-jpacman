@@ -1,0 +1,64 @@
+Risultati in: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-164100_file-1_paralleli-1_gioco_p-0.0001_senza-fantasmi_seed-42
+Comando: ./lab-jpacman.sh gioco mosse=<file> p=0.0001 seed=42 senza-fantasmi
+File: 1, partite in parallelo: 1. Risultati in: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-164100_file-1_paralleli-1_gioco_p-0.0001_senza-fantasmi_seed-42/gioco_p=0.0001_seed=42_senza-fantasmi.csv
+[1/1] m01 ok 59s mosse=378/378 score=1780 vivo=true tempoInMoveMs=298.9 mediaPerMossaMs=0.79 stati=378 suite=0 test-falliti=0 errori=0
+Finito: 1 eseguiti, 0 gia' presenti
+Misure: ./esperimenti.sh file=1 paralleli=1 gioco p=0.0001 senza-fantasmi seed=42
+Partite misurate: 1 (m01)
+Misure di ogni partita: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-164100_file-1_paralleli-1_gioco_p-0.0001_senza-fantasmi_seed-42/partite.csv
+
+== 1. Flusso di invocazione dei metodi per thread (medie per partita)
+
+thread                       partite     chiamate  attivo_s   chiamate/s inSessione  metodo piu' chiamato
+AWT-EventQueue-1                   1      2953914      38.1      77478.9          0  nl.tudelft.jpacman.sprite.ImageSprite.draw(Ljava/awt/Graphics;IIII)V
+partita-1                          1       755441      38.1      19835.3          0  nl.tudelft.jpacman.board.Board.getHeight()I
+main                               1        13387      41.4        323.1          0  nl.tudelft.jpacman.board.Direction.getDeltaX()I
+pool-1-thread-1                    1         3824      38.2        100.1          0  nl.tudelft.jpacman.level.Player.getScore()I
+
+Thread che hanno invocato metodi del gioco: 4.0 per partita
+Thread attivi in parallelo, per secondo di partita: media 2.88, massimo 4 (su 42 secondi)
+Serie per secondo (partita,thread,secondo,chiamate): /home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-164100_file-1_paralleli-1_gioco_p-0.0001_senza-fantasmi_seed-42/tutti-flusso.csv
+
+== 2. Durata delle sessioni in-vivo
+
+Nessuna sessione in-vivo eseguita
+
+== 3. Tempo medio di esecuzione di un metodo di JPacman
+
+Su tutte le invocazioni:              2.880 us  (3726566 invocazioni, 109 metodi diversi)
+Escludendo i metodi annotati:         2.801 us  (3726188 invocazioni)
+Mediana dei tempi medi dei metodi:    21.961 us  (meta' dei metodi dura in media meno di cosi')
+
+Metodi piu' invocati (chiamate, tempo medio):
+      729511      0.053 us  nl.tudelft.jpacman.board.Board.squareAt(II)Lnl/tudelft/jpacman/board/Square;
+      644700      0.110 us  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+      529635      0.571 us  nl.tudelft.jpacman.sprite.ImageSprite.draw(Ljava/awt/Graphics;IIII)V
+      495139      0.048 us  nl.tudelft.jpacman.board.Board.getWidth()I
+      460782      1.075 us  nl.tudelft.jpacman.ui.BoardPanel.render(Lnl/tudelft/jpacman/board/Square;Ljava/awt/Graphics;IIII)V
+      303282      0.051 us  nl.tudelft.jpacman.board.Board.getHeight()I
+      233730      0.046 us  nl.tudelft.jpacman.board.BoardFactory$Ground.getSprite()Lnl/tudelft/jpacman/sprite/Sprite;
+      227052      0.046 us  nl.tudelft.jpacman.board.BoardFactory$Wall.getSprite()Lnl/tudelft/jpacman/sprite/Sprite;
+       67899      0.045 us  nl.tudelft.jpacman.level.Pellet.getSprite()Lnl/tudelft/jpacman/sprite/Sprite;
+        2472      0.283 us  nl.tudelft.jpacman.game.SinglePlayerGame.getLevel()Lnl/tudelft/jpacman/level/Level;
+
+== 4. Probabilita' che un metodo sia annotato
+
+Metodi annotati nelle partite:     1
+  nl.tudelft.jpacman.game.Game.move
+Metodi totali di JPacman:          176  (50 classi nl.tudelft.jpacman)
+Probabilita' = 1 / 176 * 100 = 0.568%
+Rispetto ai soli metodi invocati nelle partite (109): 0.917%
+
+== 5. fractested pesato: richieste di sessione su uno stato gia' testato
+
+Modalita' probabilita': gia' testato = lo stesso stato catturato ha gia' avuto una sessione in questa JVM
+Richieste valutate: 378 (378.0 per partita), scartate dalla coda: 0
+fractested pesato, su tutte le richieste:         0.0000   (1 - fractested = 1.0000)
+fractested pesato, sull'ultimo quarto di ogni partita: 0.0000   (1 - fractested = 1.0000)
+Media dei fractested pesati delle partite:        0.0000
+fractested uniforme (stati coperti / stati distinti, somma sulle partite): 0.0000
+Good-Turing, probabilita' che la prossima richiesta sia su uno stato mai visto: 0.6111
+
+partita    richieste  giaTestate fractested   ultimoQuarto    stati  coperti
+m01              378           0      0.000          0.000      292        0
+Richieste una per una, con fractested cumulato e su 20 richieste: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261111-164100_file-1_paralleli-1_gioco_p-0.0001_senza-fantasmi_seed-42/tutti-fractested.csv

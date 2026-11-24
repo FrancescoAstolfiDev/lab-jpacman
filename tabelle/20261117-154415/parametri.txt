@@ -1,0 +1,7 @@
+PARTITE=50
+THREAD=4
+PT=0.2
+SESSION=fantasmi
+LISTA_P=(0.2 )
+LISTA_N=(4 )
+EXTRA=(jvm=unica )

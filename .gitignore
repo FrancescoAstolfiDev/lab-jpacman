@@ -1,0 +1,17 @@
+# Misure del profiler (decine di GB)
+/misure/
+
+# Log delle esecuzioni (lab-jpacman.log e i log divisi per partita lab-jpacman.<n>.log)
+/lab-jpacman.log
+/lab-jpacman.*.log
+
+# Classi compilate: le ricompila lab-jpacman.sh / misure.sh
+/classes/
+/classes-profiler/
+
+# Python
+__pycache__/
+*.pyc
+
+# Documenti Word
+*.docx

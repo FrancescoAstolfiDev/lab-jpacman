@@ -1,0 +1,1 @@
+p=0.0001 paralleli=4		./misure.sh file=50 paralleli=4 fantasmi p=0.0001

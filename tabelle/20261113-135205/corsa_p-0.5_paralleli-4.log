@@ -1,0 +1,461 @@
+Risultati in: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-140830_file-50_paralleli-4_fantasmi_p-0.5_jvm-unica_seed-42_k-16
+Comando: ./lab-jpacman.sh fantasmi mosse=<file> k=16 p=0.5 seed=42
+File: 50, partite in parallelo: 4, JVM: unica. Risultati in: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-140830_file-50_paralleli-4_fantasmi_p-0.5_jvm-unica_seed-42_k-16/fantasmi_jvm=unica_k=16_p=0.5_seed=42.csv
+[1/50] m01 ok 313s (JVM con 50 partite) partita=1 mosse=50/378 score=140 vivo=false tempoInMoveMs=13812.9 mediaPerMossaMs=276.26 file=mosse/set50/m01-copertura.txt partita=1 stati=96 suite=39 test-falliti=0 errori=0
+[2/50] m02 ok 313s (JVM con 50 partite) partita=2 mosse=99/368 score=600 vivo=false tempoInMoveMs=21350.0 mediaPerMossaMs=215.66 file=mosse/set50/m02-copertura.txt partita=2 stati=154 suite=75 test-falliti=4 errori=0
+[3/50] m03 ok 313s (JVM con 50 partite) partita=3 mosse=39/441 score=190 vivo=false tempoInMoveMs=11729.7 mediaPerMossaMs=300.76 file=mosse/set50/m03-copertura.txt partita=3 stati=64 suite=29 test-falliti=6 errori=0
+[4/50] m04 ok 313s (JVM con 50 partite) partita=4 mosse=32/375 score=60 vivo=false tempoInMoveMs=13324.6 mediaPerMossaMs=416.39 file=mosse/set50/m04-copertura.txt partita=4 stati=76 suite=35 test-falliti=0 errori=0
+[5/50] m05 ok 313s (JVM con 50 partite) partita=5 mosse=34/471 score=80 vivo=false tempoInMoveMs=5906.6 mediaPerMossaMs=173.72 file=mosse/set50/m05-copertura.txt partita=5 stati=51 suite=25 test-falliti=0 errori=0
+[6/50] m06 ok 313s (JVM con 50 partite) partita=6 mosse=121/363 score=320 vivo=false tempoInMoveMs=24645.7 mediaPerMossaMs=203.68 file=mosse/set50/m06-copertura.txt partita=6 stati=167 suite=80 test-falliti=0 errori=0
+[7/50] m07 ok 313s (JVM con 50 partite) partita=7 mosse=16/197 score=50 vivo=false tempoInMoveMs=2177.9 mediaPerMossaMs=136.12 file=mosse/set50/m07-regione.txt partita=7 stati=29 suite=11 test-falliti=0 errori=0
+[8/50] m08 ok 313s (JVM con 50 partite) partita=8 mosse=48/72 score=60 vivo=false tempoInMoveMs=9100.0 mediaPerMossaMs=189.58 file=mosse/set50/m08-regione.txt partita=8 stati=75 suite=35 test-falliti=0 errori=0
+[9/50] m09 ok 313s (JVM con 50 partite) partita=9 mosse=39/182 score=50 vivo=false tempoInMoveMs=7307.4 mediaPerMossaMs=187.37 file=mosse/set50/m09-regione.txt partita=9 stati=63 suite=30 test-falliti=2 errori=0
+[10/50] m10 ok 313s (JVM con 50 partite) partita=10 mosse=29/66 score=210 vivo=false tempoInMoveMs=7935.4 mediaPerMossaMs=273.64 file=mosse/set50/m10-regione.txt partita=10 stati=47 suite=21 test-falliti=0 errori=0
+[11/50] m11 ok 313s (JVM con 50 partite) partita=11 mosse=55/157 score=270 vivo=false tempoInMoveMs=13240.5 mediaPerMossaMs=240.74 file=mosse/set50/m11-regione.txt partita=11 stati=85 suite=46 test-falliti=14 errori=0
+[12/50] m12 ok 313s (JVM con 50 partite) partita=12 mosse=20/108 score=60 vivo=false tempoInMoveMs=5610.8 mediaPerMossaMs=280.54 file=mosse/set50/m12-regione.txt partita=12 stati=34 suite=16 test-falliti=0 errori=0
+[13/50] m13 ok 313s (JVM con 50 partite) partita=13 mosse=185/185 score=130 vivo=true tempoInMoveMs=23826.4 mediaPerMossaMs=128.79 file=mosse/set50/m13-regione.txt partita=13 stati=74 suite=35 test-falliti=15 errori=0
+[14/50] m14 ok 313s (JVM con 50 partite) partita=14 mosse=28/104 score=130 vivo=false tempoInMoveMs=6191.8 mediaPerMossaMs=221.14 file=mosse/set50/m14-regione.txt partita=14 stati=50 suite=24 test-falliti=0 errori=0
+[15/50] m15 ok 313s (JVM con 50 partite) partita=15 mosse=74/74 score=160 vivo=true tempoInMoveMs=7715.2 mediaPerMossaMs=104.26 file=mosse/set50/m15-regione.txt partita=15 stati=83 suite=44 test-falliti=0 errori=0
+[16/50] m16 ok 313s (JVM con 50 partite) partita=16 mosse=182/182 score=1050 vivo=true tempoInMoveMs=25874.3 mediaPerMossaMs=142.17 file=mosse/set50/m16-casuale.txt partita=16 stati=8 suite=1 test-falliti=0 errori=0
+[17/50] m17 ok 313s (JVM con 50 partite) partita=17 mosse=32/203 score=130 vivo=false tempoInMoveMs=3462.3 mediaPerMossaMs=108.20 file=mosse/set50/m17-casuale.txt partita=17 stati=35 suite=19 test-falliti=1 errori=0
+[18/50] m18 ok 313s (JVM con 50 partite) partita=18 mosse=70/200 score=310 vivo=false tempoInMoveMs=6678.0 mediaPerMossaMs=95.40 file=mosse/set50/m18-casuale.txt partita=18 stati=89 suite=46 test-falliti=5 errori=0
+[19/50] m19 ok 313s (JVM con 50 partite) partita=19 mosse=86/103 score=340 vivo=false tempoInMoveMs=11172.5 mediaPerMossaMs=129.91 file=mosse/set50/m19-casuale.txt partita=19 stati=125 suite=66 test-falliti=0 errori=0
+[20/50] m20 ok 313s (JVM con 50 partite) partita=20 mosse=42/288 score=200 vivo=false tempoInMoveMs=5465.4 mediaPerMossaMs=130.13 file=mosse/set50/m20-casuale.txt partita=20 stati=65 suite=40 test-falliti=0 errori=0
+[21/50] m21 ok 313s (JVM con 50 partite) partita=21 mosse=33/123 score=150 vivo=false tempoInMoveMs=9056.8 mediaPerMossaMs=274.45 file=mosse/set50/m21-casuale.txt partita=21 stati=57 suite=23 test-falliti=0 errori=0
+[22/50] m22 ok 313s (JVM con 50 partite) partita=22 mosse=17/76 score=50 vivo=false tempoInMoveMs=3540.2 mediaPerMossaMs=208.25 file=mosse/set50/m22-casuale.txt partita=22 stati=31 suite=12 test-falliti=0 errori=0
+[23/50] m23 ok 313s (JVM con 50 partite) partita=23 mosse=26/143 score=60 vivo=false tempoInMoveMs=9809.5 mediaPerMossaMs=377.29 file=mosse/set50/m23-casuale.txt partita=23 stati=60 suite=37 test-falliti=10 errori=0
+[24/50] m24 ok 313s (JVM con 50 partite) partita=24 mosse=18/102 score=60 vivo=false tempoInMoveMs=8138.4 mediaPerMossaMs=452.14 file=mosse/set50/m24-casuale.txt partita=24 stati=40 suite=22 test-falliti=0 errori=0
+[25/50] m25 ok 313s (JVM con 50 partite) partita=25 mosse=168/168 score=770 vivo=true tempoInMoveMs=25231.7 mediaPerMossaMs=150.19 file=mosse/set50/m25-casuale.txt partita=25 stati=15 suite=6 test-falliti=0 errori=0
+[26/50] m26 ok 313s (JVM con 50 partite) partita=26 mosse=35/277 score=120 vivo=false tempoInMoveMs=8580.4 mediaPerMossaMs=245.15 file=mosse/set50/m26-tunnel.txt partita=26 stati=65 suite=30 test-falliti=0 errori=0
+[27/50] m27 ok 313s (JVM con 50 partite) partita=27 mosse=24/169 score=120 vivo=false tempoInMoveMs=3823.4 mediaPerMossaMs=159.31 file=mosse/set50/m27-tunnel.txt partita=27 stati=35 suite=19 test-falliti=0 errori=0
+[28/50] m28 ok 313s (JVM con 50 partite) partita=28 mosse=23/156 score=50 vivo=false tempoInMoveMs=3939.1 mediaPerMossaMs=171.27 file=mosse/set50/m28-tunnel.txt partita=28 stati=41 suite=20 test-falliti=0 errori=0
+[29/50] m29 ok 313s (JVM con 50 partite) partita=29 mosse=44/196 score=120 vivo=false tempoInMoveMs=7497.0 mediaPerMossaMs=170.39 file=mosse/set50/m29-tunnel.txt partita=29 stati=59 suite=27 test-falliti=0 errori=0
+[30/50] m30 ok 313s (JVM con 50 partite) partita=30 mosse=27/164 score=120 vivo=false tempoInMoveMs=5473.1 mediaPerMossaMs=202.71 file=mosse/set50/m30-tunnel.txt partita=30 stati=42 suite=24 test-falliti=6 errori=0
+[31/50] m31 ok 313s (JVM con 50 partite) partita=31 mosse=55/167 score=160 vivo=false tempoInMoveMs=8103.9 mediaPerMossaMs=147.34 file=mosse/set50/m31-tunnel.txt partita=31 stati=70 suite=37 test-falliti=8 errori=0
+[32/50] m32 ok 313s (JVM con 50 partite) partita=32 mosse=18/147 score=60 vivo=false tempoInMoveMs=3295.9 mediaPerMossaMs=183.11 file=mosse/set50/m32-muri.txt partita=32 stati=23 suite=13 test-falliti=0 errori=0
+[33/50] m33 ok 313s (JVM con 50 partite) partita=33 mosse=129/129 score=290 vivo=true tempoInMoveMs=14688.8 mediaPerMossaMs=113.87 file=mosse/set50/m33-muri.txt partita=33 stati=8 suite=3 test-falliti=0 errori=0
+[34/50] m34 ok 313s (JVM con 50 partite) partita=34 mosse=34/230 score=140 vivo=false tempoInMoveMs=4363.7 mediaPerMossaMs=128.34 file=mosse/set50/m34-muri.txt partita=34 stati=44 suite=27 test-falliti=3 errori=0
+[35/50] m35 ok 313s (JVM con 50 partite) partita=35 mosse=79/137 score=120 vivo=false tempoInMoveMs=9309.0 mediaPerMossaMs=117.84 file=mosse/set50/m35-muri.txt partita=35 stati=48 suite=31 test-falliti=15 errori=0
+[36/50] m36 ok 313s (JVM con 50 partite) partita=36 mosse=63/144 score=210 vivo=false tempoInMoveMs=7196.9 mediaPerMossaMs=114.24 file=mosse/set50/m36-muri.txt partita=36 stati=84 suite=41 test-falliti=0 errori=0
+[37/50] m37 ok 313s (JVM con 50 partite) partita=37 mosse=128/128 score=210 vivo=true tempoInMoveMs=22404.2 mediaPerMossaMs=175.03 file=mosse/set50/m37-muri.txt partita=37 stati=57 suite=25 test-falliti=0 errori=0
+[38/50] m38 ok 313s (JVM con 50 partite) partita=38 mosse=37/92 score=220 vivo=false tempoInMoveMs=4784.3 mediaPerMossaMs=129.31 file=mosse/set50/m38-fermo.txt partita=38 stati=36 suite=14 test-falliti=0 errori=0
+[39/50] m39 ok 313s (JVM con 50 partite) partita=39 mosse=29/99 score=50 vivo=false tempoInMoveMs=3620.1 mediaPerMossaMs=124.83 file=mosse/set50/m39-fermo.txt partita=39 stati=51 suite=21 test-falliti=0 errori=0
+[40/50] m40 ok 313s (JVM con 50 partite) partita=40 mosse=115/115 score=60 vivo=true tempoInMoveMs=22607.6 mediaPerMossaMs=196.59 file=mosse/set50/m40-fermo.txt partita=40 stati=120 suite=65 test-falliti=54 errori=0
+[41/50] m41 ok 313s (JVM con 50 partite) partita=41 mosse=60/158 score=80 vivo=false tempoInMoveMs=12605.3 mediaPerMossaMs=210.09 file=mosse/set50/m41-fermo.txt partita=41 stati=81 suite=42 test-falliti=0 errori=0
+[42/50] m42 ok 313s (JVM con 50 partite) partita=42 mosse=34/78 score=150 vivo=false tempoInMoveMs=9553.9 mediaPerMossaMs=281.00 file=mosse/set50/m42-fermo.txt partita=42 stati=55 suite=31 test-falliti=7 errori=0
+[43/50] m43 ok 313s (JVM con 50 partite) partita=43 mosse=94/105 score=590 vivo=false tempoInMoveMs=19852.7 mediaPerMossaMs=211.20 file=mosse/set50/m43-giro.txt partita=43 stati=127 suite=51 test-falliti=0 errori=0
+[44/50] m44 ok 313s (JVM con 50 partite) partita=44 mosse=34/113 score=170 vivo=false tempoInMoveMs=5564.2 mediaPerMossaMs=163.65 file=mosse/set50/m44-giro.txt partita=44 stati=45 suite=25 test-falliti=0 errori=0
+[45/50] m45 ok 313s (JVM con 50 partite) partita=45 mosse=90/90 score=180 vivo=true tempoInMoveMs=27450.6 mediaPerMossaMs=305.01 file=mosse/set50/m45-giro.txt partita=45 stati=36 suite=17 test-falliti=3 errori=0
+[46/50] m46 ok 313s (JVM con 50 partite) partita=46 mosse=35/94 score=130 vivo=false tempoInMoveMs=12314.6 mediaPerMossaMs=351.85 file=mosse/set50/m46-giro.txt partita=46 stati=67 suite=34 test-falliti=16 errori=0
+[47/50] m47 ok 313s (JVM con 50 partite) partita=47 mosse=32/95 score=80 vivo=false tempoInMoveMs=15787.1 mediaPerMossaMs=493.35 file=mosse/set50/m47-giro.txt partita=47 stati=56 suite=26 test-falliti=0 errori=0
+[48/50] m48 ok 313s (JVM con 50 partite) partita=48 mosse=31/113 score=310 vivo=false tempoInMoveMs=12534.9 mediaPerMossaMs=404.35 file=mosse/set50/m48-giro.txt partita=48 stati=57 suite=31 test-falliti=1 errori=0
+[49/50] m49 ok 313s (JVM con 50 partite) partita=49 mosse=90/90 score=110 vivo=true tempoInMoveMs=14606.3 mediaPerMossaMs=162.29 file=mosse/set50/m49-giro.txt partita=49 stati=97 suite=45 test-falliti=0 errori=0
+[50/50] m50 ok 313s (JVM con 50 partite) partita=50 mosse=42/84 score=120 vivo=false tempoInMoveMs=6646.7 mediaPerMossaMs=158.26 file=mosse/set50/m50-giro.txt partita=50 stati=54 suite=31 test-falliti=0 errori=0
+Finito: 50 eseguiti, 0 gia' presenti
+Misure: ./esperimenti.sh file=50 paralleli=4 fantasmi p=0.5 jvm=unica seed=42 k=16
+Partite misurate: 50 (m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 m13 m14 m15 m16 m17 m18 m19 m20 m21 m22 m23 m24 m25 m26 m27 m28 m29 m30 m31 m32 m33 m34 m35 m36 m37 m38 m39 m40 m41 m42 m43 m44 m45 m46 m47 m48 m49 m50)
+Partite in parallelo: 4 (nella stessa JVM), tempi e durate alterati dalla concorrenza
+Misure di ogni partita: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-140830_file-50_paralleli-4_fantasmi_p-0.5_jvm-unica_seed-42_k-16/partite.csv
+
+== 1. Flusso di invocazione dei metodi per thread (medie per partita)
+
+thread                       partite     chiamate  attivo_s   chiamate/s inSessione  metodo piu' chiamato
+pool-102-thread-1                  1      1829463      86.5      21162.0          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-175-thread-1                  1      1559115      92.8      16799.6          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-64-thread-1                   1      1535492      51.7      29723.7          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+AWT-EventQueue-1                  50      1391242     217.3       6401.6          0  nl.tudelft.jpacman.sprite.ImageSprite.draw(Ljava/awt/Graphics;IIII)V
+pool-73-thread-1                   1      1234303      47.9      25774.4          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-9-thread-1                    1      1208136      39.3      30763.5          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-28-thread-1                   1       899418      36.5      24630.4     491756  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-212-thread-1                  1       825692      53.8      15357.9          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-199-thread-1                  1       771265      53.1      14522.2      46780  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-185-thread-1                  1       723197      49.1      14729.8      46682  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-225-thread-1                  1       633154      42.2      15001.1          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-153-thread-1                  1       619952      26.5      23379.1          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-215-thread-1                  1       525269      40.9      12843.9    5805447  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-92-thread-1                   1       520697      19.2      27082.3     395225  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-242-thread-1                  1       466010      23.6      19775.2      42692  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-30-thread-1                   1       446177      36.5      12238.5     486227  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-53-thread-1                   1       427514      16.8      25432.2          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-27-thread-1                   1       423688      36.3      11659.7    3831656  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-2-thread-1                    1       419153      18.7      22435.4          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-90-thread-1                   1       401928      13.5      29874.1      33696  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-13-thread-1                   1       394455      15.5      25500.7          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-202-thread-1                  1       372658      23.7      15722.2          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-47-thread-1                   1       366657      14.6      25146.7          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-250-thread-1                  1       340118      16.0      21295.8          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-40-thread-1                   1       330448      13.7      24156.7     958900  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-177-thread-1                  1       306447      13.3      23087.7          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-18-thread-1                   1       303538      16.1      18815.5          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-168-thread-1                  1       302064      14.1      21441.1          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-142-thread-1                  1       298555      11.6      25759.4          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-7-thread-1                    1       296465      31.1       9543.2      39470  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-13                         1       286078      42.4       6752.7      38379  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-16                         1       285516      44.1       6472.2     221380  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-25                         1       274602      42.2       6513.1     219471  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-95-thread-1                   1       266362      19.4      13714.5    1233714  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-89-thread-1                   1       254876      13.5      18883.0     957785  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-184-thread-1                  1       247155      23.7      10450.0     979730  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-127-thread-1                  1       242964      11.8      20672.1      97140  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-239-thread-1                  1       242214      15.3      15822.6          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-200-thread-1                  1       238500      29.8       8003.3    1249409  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-8-thread-1                    1       236185      31.1       7606.4    1065878  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-214-thread-1                  1       234934      29.0       8112.9     262891  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-234-thread-1                  1       234287      18.8      12493.8          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-93-thread-1                   1       230605      19.4      11897.4    1362422  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-147-thread-1                  1       228781       9.1      25186.9          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-52-thread-1                   1       227360      18.5      12308.0     901407  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-37-thread-1                   1       227140      13.7      16569.4    1047209  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-44-thread-1                   1       223693      11.0      20350.3          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-244-thread-1                  1       218179      23.5       9299.4     605658  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-65-thread-1                   1       217627      19.9      10949.0     594820  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-198-thread-1                  1       215592      34.0       6341.3     423602  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-218-thread-1                  1       214995      12.0      17854.4          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-83-thread-1                   1       214635       6.4      33373.9          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-20-thread-1                   1       213393      16.1      13242.8    1245440  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-63-thread-1                   1       213311      19.8      10782.9    1950029  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-213-thread-1                  1       204116      29.0       7028.7     530524  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-29-thread-1                   1       203933      19.3      10568.0     794083  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-75-thread-1                   1       202919      14.9      13624.8     452592  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-10-thread-1                   1       202519      31.0       6527.1      62277  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-210-thread-1                  1       201853      12.7      15895.4          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-204-thread-1                  1       197054      18.4      10717.3    2057585  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-230-thread-1                  1       195859      15.6      12561.9          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-33                         1       195460      27.7       7062.5          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-37                         1       193906      35.2       5505.5          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-205-thread-1                  1       193210      18.4      10490.8     409657  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-245-thread-1                  1       192058      23.6       8154.3     193086  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-105-thread-1                  1       188759      12.2      15530.7     991217  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-179-thread-1                  1       186480      13.3      14036.3     966755  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-117-thread-1                  1       186300       9.9      18900.1    1464084  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-6                          1       183366      36.8       4987.8          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-88-thread-1                   1       178170      13.5      13244.9     190755  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-190-thread-1                  1       178120       8.3      21502.1          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-40                         1       175408      34.1       5140.5          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-14-thread-1                   1       174251      15.4      11293.5    2249867  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-132-thread-1                  1       172077       6.0      28495.8      47908  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-155-thread-1                  1       171691      13.5      12714.2     609363  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-97-thread-1                   1       166973       9.4      17694.2          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-143-thread-1                  1       165013      11.6      14210.3     220141  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-69-thread-1                   1       164379       8.5      19234.8          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-94-thread-1                   1       163091      19.4       8414.0     780305  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+partita-4                          1       160852      16.5       9731.6    1864520  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-15-thread-1                   1       157403      15.5      10185.4     895416  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-183-thread-1                  1       157047      10.0      15751.8     926596  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-87-thread-1                   1       156633      13.3      11777.8     307484  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-154-thread-1                  1       156549      13.5      11600.8     927752  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-5-thread-1                    1       155588      18.7       8320.6      49680  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-2                          1       150348      31.3       4808.8          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-55-thread-1                   1       150066      18.4       8135.4          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-42-thread-1                   1       150028      11.0      13617.3    1225064  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-247-thread-1                  1       149582      10.8      13833.7     450903  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-233-thread-1                  1       146249      18.8       7788.1     725390  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-4-thread-1                    1       145373      18.7       7789.5     660153  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-74-thread-1                   1       144931      14.8       9777.8     496148  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-38-thread-1                   1       144265      13.7      10553.4     707714  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-25-thread-1                   1       143518       9.0      15923.0          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-43                         1       142821      29.3       4880.2          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-128-thread-1                  1       138892      13.2      10500.9    1166254  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-180-thread-1                  1       136840      13.3      10306.1    1594700  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+partita-45                         1       136312      36.5       3738.3          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-49                         1       136287      23.6       5769.2          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-152-thread-1                  1       135248      13.5      10021.9     831633  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-178-thread-1                  1       130325      13.3       9816.9     433558  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-170-thread-1                  1       129491       7.5      17375.0     202368  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-174-thread-1                  1       129252      16.9       7670.4     813017  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-223-thread-1                  1       129003      26.4       4878.9     414446  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-19                         1       128945      19.8       6517.2          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-35                         1       127199      17.2       7386.4     177904  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-203-thread-1                  1       124712      18.3       6800.9      96799  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-133-thread-1                  1       123244       5.9      21033.9    1754854  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-98-thread-1                   1       122618       9.5      12960.4     543082  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-54-thread-1                   1       122254      18.4       6627.6          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-209-thread-1                  1       121665      12.7       9559.9    1142744  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-108-thread-1                  1       119762       9.1      13165.7    1769086  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-114-thread-1                  1       114219      12.1       9446.7          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-85-thread-1                   1       113270       6.3      17929.4     758941  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+partita-15                         1       112193      15.1       7407.4          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-112-thread-1                  1       111827      11.8       9446.7          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-248-thread-1                  1       111499      10.6      10504.4     273724  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-72-thread-1                   1       109963       8.4      13167.2     117488  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-219-thread-1                  1       109938       8.7      12601.6     922085  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-104-thread-1                  1       108869      12.1       9013.3          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-3-thread-1                    1       107603      18.7       5742.8          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-249-thread-1                  1       106974      10.5      10193.6     452306  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-58-thread-1                   1       106658       7.1      14977.1          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-60-thread-1                   1       106531       7.8      13620.3    1383369  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-18                         1       106273      13.7       7756.6          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-48-thread-1                   1       106172      10.6      10060.8     127171  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-23-thread-1                   1       103224       9.0      11425.0     286200  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-144-thread-1                  1       101031      11.6       8713.3      63402  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-84-thread-1                   1       100671       6.3      15969.5     503025  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-17-thread-1                   1       100409      16.1       6231.0          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-82-thread-1                   1        99369       6.4      15458.7     723073  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-217-thread-1                  1        98213       8.8      11192.2     415396  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-129-thread-1                  1        96679      11.8       8224.0     113031  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-137-thread-1                  1        96491       6.0      15963.6     376676  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-229-thread-1                  1        95010      15.5       6128.5          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-237-thread-1                  1        94911      15.3       6198.3     796677  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-100-thread-1                  1        94411       9.4       9997.4     389525  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+partita-36                         1        94032      13.5       6962.7          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-194-thread-1                  1        93960       6.4      14793.3      48267  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-24-thread-1                   1        93467       9.0      10393.1     507149  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-238-thread-1                  1        92943      15.4       6025.2          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-232-thread-1                  1        92880      18.8       4950.8          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-39-thread-1                   1        92830      13.7       6783.2          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-235-thread-1                  1        92563      18.8       4934.7     478746  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-103-thread-1                  1        92042      12.1       7587.7          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-140-thread-1                  1        91292       5.9      15601.4      46883  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-41                         1        90761      18.6       4876.0          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-187-thread-1                  1        90052       8.3      10881.4     508994  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-125-thread-1                  1        89298       5.2      17087.3          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-220-thread-1                  1        89155       8.6      10355.8     548680  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-109-thread-1                  1        87923       4.8      18170.1          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-169-thread-1                  1        86264       7.5      11468.4     354805  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-208-thread-1                  1        84030      12.7       6596.7     252179  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-31                         1        83401      13.7       6080.5          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-119-thread-1                  1        83025       9.5       8714.9          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-240-thread-1                  1        82945      15.3       5420.8          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-70-thread-1                   1        82363       8.7       9476.6     200727  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-11                         1        82015      18.7       4374.6          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-49-thread-1                   1        80908      10.4       7771.4          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-227-thread-1                  1        80895      15.6       5191.0     187450  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-207-thread-1                  1        79535      12.8       6231.2          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-167-thread-1                  1        79224       7.4      10684.6      37524  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-19-thread-1                   1        78569      16.2       4861.5      47548  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-164-thread-1                  1        78482       2.5      31570.1          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-150-thread-1                  1        78114       8.0       9767.2     204718  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-99-thread-1                   1        77366       9.4       8207.6     525985  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-148-thread-1                  1        75984       8.0       9499.6     224895  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-1                          1        75763      18.9       4012.5          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-159-thread-1                  1        73739       3.2      22724.5    1346562  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-12-thread-1                   1        73128      15.4       4734.8      43054  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-8                          1        72677      13.9       5225.9          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-145-thread-1                  1        70902       8.2       8682.5      49677  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-50-thread-1                   1        69055      10.4       6646.5          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-172-thread-1                  1        67865       4.7      14382.7     624989  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-110-thread-1                  1        67172       4.8      14083.8     316662  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-228-thread-1                  1        66795      15.6       4288.3          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-107-thread-1                  1        66599       5.0      13200.1     405789  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-134-thread-1                  1        65605       6.0      10910.9      43367  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-29                         1        65148      11.9       5473.1          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-173-thread-1                  1        64766       4.6      13949.9     236444  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-113-thread-1                  1        64675      11.9       5431.0     154375  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-43-thread-1                   1        63864      11.0       5815.4          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-20                         1        63795       9.7       6596.5          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-50                         1        63664      10.9       5866.1          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-130-thread-1                  1        63602      11.8       5403.3          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-189-thread-1                  1        62189       8.3       7522.0     183146  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-67-thread-1                   1        61076       8.7       6990.5      51169  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-3                          1        59174      15.6       3784.8          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-9                          1        59144      11.2       5272.4          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-157-thread-1                  1        59070       4.6      12725.7          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-38                         1        57748       8.5       6788.9          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-45-thread-1                   1        57082      11.0       5201.3          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-149-thread-1                  1        57077       7.9       7192.6          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-46                         1        53077      15.8       3355.2          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-115-thread-1                  1        52067      12.1       4315.7          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-139-thread-1                  1        51955       6.1       8586.8      44600  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-68-thread-1                   1        51808       8.6       6055.2          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-44                         1        51651       9.0       5758.9          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-42                         1        51645      13.0       3985.6          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-26                         1        51559      12.1       4264.9          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-5                          1        51515       9.3       5532.5          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-32-thread-1                   1        50855       3.3      15609.3          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-192-thread-1                  1        50582       6.4       7910.9      91378  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+pool-59-thread-1                   1        50463       7.2       6997.7      40146  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-34-thread-1                   1        50450       3.4      14924.2     132308  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-34                         1        50092       7.8       6447.5          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-21                         1        50080      12.4       4051.3          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-120-thread-1                  1        49675       9.4       5279.5          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-193-thread-1                  1        48750       6.3       7779.4      46111  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-17                         1        48564       6.7       7284.9          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-195-thread-1                  1        47256       6.2       7563.3      94496  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+partita-48                         1        47201      15.6       3018.2          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-47                         1        46951      19.0       2472.3          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-39                         1        45390       6.5       6939.7          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-10                         1        44098      10.8       4068.5          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-135-thread-1                  1        42909       6.0       7114.3          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-138-thread-1                  1        42869       6.0       7087.7     283288  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+partita-14                         1        42513       9.0       4726.0          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-22-thread-1                   1        42196       0.8      54834.3          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-35-thread-1                   1        41961       3.5      11856.9     209290  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-30                         1        40986       8.2       5012.6          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-33-thread-1                   1        39440       3.4      11748.3          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-79-thread-1                   1        39047       1.5      26397.4          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-78-thread-1                   1        38124       1.5      25548.4     648927  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-23                         1        37876      12.4       3051.2          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-118-thread-1                  1        37681       9.5       3962.0          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-160-thread-1                  1        37543       3.3      11341.8          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-27                         1        36455       6.2       5854.7          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-28                         1        34835       6.2       5580.3          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-57-thread-1                   1        33964       5.1       6697.6          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-158-thread-1                  1        32392       4.8       6802.2      37657  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-182-thread-1                  1        31045       3.2       9828.3          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-243-thread-1                  1        30658       7.3       4186.5          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-12                         1        30345       7.6       3985.8          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-163-thread-1                  1        30241       1.4      22202.8     196126  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-224-thread-1                  1        28248       2.2      12728.4          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-222-thread-1                  1        28106       2.2      12853.2          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-32                         1        27292       5.2       5243.8          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-22                         1        25801       5.2       4921.4          0  nl.tudelft.jpacman.board.Board.getHeight()I
+partita-24                         1        25782       9.9       2593.6          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-122-thread-1                  1        24561       4.0       6202.6          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+partita-7                          1        24278       3.8       6422.6          0  nl.tudelft.jpacman.board.Board.getHeight()I
+pool-197-thread-1                  1        22985       1.9      12209.4          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-80-thread-1                   1        21676       1.3      16226.5          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-124-thread-1                  1        21468       4.0       5400.4          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-123-thread-1                  1        21184       3.9       5376.5          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-62-thread-1                   1        20298       2.0      10256.5          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-77-thread-1                   1        20244       1.2      16332.0          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-165-thread-1                  1        18255       1.4      13405.7          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-162-thread-1                  1        17103       1.4      12584.9          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+pool-188-thread-1                  1        13518       1.0      13911.9          0  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+main                              50        13489     219.7         61.4          0  nl.tudelft.jpacman.board.Square.link(Lnl/tudelft/jpacman/board/Square;Lnl/tudelft/jpacman/board/Direction;)V
+pool-76-thread-1                   1         4416      44.1        100.1          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-61-thread-1                   1         4240      42.4        100.1          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-121-thread-1                  1         4220      42.2        100.1          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-26-thread-1                   1         3680      36.8        100.1          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-221-thread-1                  1         3648      36.4        100.1          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-181-thread-1                  1         3524      35.2        100.1          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-196-thread-1                  1         3416      34.1        100.1          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-6-thread-1                    1         3132      31.3        100.1          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-211-thread-1                  1         2928      29.2        100.1          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-161-thread-1                  1         2772      27.7        100.1          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-241-thread-1                  1         2364      23.6        100.2          0  nl.tudelft.jpacman.level.Player.getScore()I
+pool-91-thread-1                   1         1984      19.8        100.2          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-231-thread-1                  1         1904      19.0        100.2          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-1-thread-1                    1         1896      18.9        100.2          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-51-thread-1                   1         1876      18.7        100.2          0  nl.tudelft.jpacman.ui.ScorePanel.refresh()V
+pool-201-thread-1                  1         1864      18.6        100.2          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-171-thread-1                  1         1724      17.2        100.2          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-16-thread-1                   1         1656      16.5        100.3          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-226-thread-1                  1         1584      15.8        100.3          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-236-thread-1                  1         1568      15.6        100.3          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-11-thread-1                   1         1564      15.6        100.2          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-71-thread-1                   1         1516      15.1        100.3          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-36-thread-1                   1         1392      13.9        100.3          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-151-thread-1                  1         1376      13.7        100.3          0  nl.tudelft.jpacman.ui.ScorePanel.refresh()V
+pool-86-thread-1                   1         1372      13.7        100.3          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-176-thread-1                  1         1352      13.5        100.3          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-206-thread-1                  1         1300      13.0        100.3          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-111-thread-1                  1         1244      12.4        100.3          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-101-thread-1                  1         1240      12.4        100.3          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-126-thread-1                  1         1212      12.1        100.3          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-141-thread-1                  1         1192      11.9        100.3          0  nl.tudelft.jpacman.level.Player.getScore()I
+pool-41-thread-1                   1         1124      11.2        100.4          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-46-thread-1                   1         1088      10.8        100.4          0  nl.tudelft.jpacman.level.Player.getScore()I
+pool-246-thread-1                  1         1088      10.8        100.4          0  nl.tudelft.jpacman.level.Player.getScore()I
+pool-116-thread-1                  1          996       9.9        100.4          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-96-thread-1                   1          972       9.7        100.4          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-21-thread-1                   1          936       9.3        100.6          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-66-thread-1                   1          904       9.0        100.5          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-216-thread-1                  1          900       9.0        100.5          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-186-thread-1                  1          852       8.5        100.5          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-146-thread-1                  1          820       8.2        100.5          0  nl.tudelft.jpacman.level.Player.getScore()I
+pool-166-thread-1                  1          780       7.8        100.5          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-56-thread-1                   1          764       7.6        100.6          0  nl.tudelft.jpacman.ui.ScorePanel.refresh()V
+pool-81-thread-1                   1          668       6.6        100.6          0  nl.tudelft.jpacman.level.Player.isAlive()Z
+pool-191-thread-1                  1          656       6.5        100.6          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-136-thread-1                  1          628       6.2        100.7          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-131-thread-1                  1          624       6.2        100.6          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-106-thread-1                  1          528       5.2        100.8          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+pool-156-thread-1                  1          524       5.2        100.8          0  nl.tudelft.jpacman.ui.ScorePanel.refresh()V
+pool-31-thread-1                   1          380       3.8        101.1          0  nl.tudelft.jpacman.ui.PacManUI.nextFrame()V
+
+Thread che hanno invocato metodi del gioco: 8.0 per partita
+Thread attivi in parallelo, per secondo di partita: media 1.67, massimo 8 (su 11000 secondi)
+Serie per secondo (partita,thread,secondo,chiamate): /home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-140830_file-50_paralleli-4_fantasmi_p-0.5_jvm-unica_seed-42_k-16/tutti-flusso.csv
+
+== 2. Durata delle sessioni in-vivo
+
+Sessioni: 1547 (30.9 per partita)  media: 117.830 ms  minima: 7.053 ms  massima: 677.016 ms
+
+== 3. Tempo medio di esecuzione di un metodo di JPacman
+
+Su tutte le invocazioni:              63.513 us  (113110881 invocazioni, 140 metodi diversi)
+Escludendo i metodi annotati:         48.800 us  (113104766 invocazioni)
+Mediana dei tempi medi dei metodi:    21.460 us  (meta' dei metodi dura in media meno di cosi')
+
+Metodi piu' invocati (chiamate, tempo medio):
+    15385077      0.259 us  nl.tudelft.jpacman.board.Square.getSquareAt(Lnl/tudelft/jpacman/board/Direction;)Lnl/tudelft/jpacman/board/Square;
+    15214639      0.148 us  nl.tudelft.jpacman.board.Square.getOccupants()Ljava/util/List;
+    14657118      0.039 us  nl.tudelft.jpacman.board.Board.squareAt(II)Lnl/tudelft/jpacman/board/Square;
+    13697012      0.738 us  nl.tudelft.jpacman.sprite.ImageSprite.draw(Ljava/awt/Graphics;IIII)V
+    10859707      0.050 us  nl.tudelft.jpacman.board.Board.getWidth()I
+    10173429      1.527 us  nl.tudelft.jpacman.ui.BoardPanel.render(Lnl/tudelft/jpacman/board/Square;Ljava/awt/Graphics;IIII)V
+     5181747      0.038 us  nl.tudelft.jpacman.board.Board.getHeight()I
+     5160435      0.042 us  nl.tudelft.jpacman.board.BoardFactory$Ground.getSprite()Lnl/tudelft/jpacman/sprite/Sprite;
+     5012993      0.043 us  nl.tudelft.jpacman.board.BoardFactory$Wall.getSprite()Lnl/tudelft/jpacman/sprite/Sprite;
+     3867169      0.071 us  nl.tudelft.jpacman.board.Direction.values()[Lnl/tudelft/jpacman/board/Direction;
+
+== 4. Probabilita' che un metodo sia annotato
+
+Metodi annotati nelle partite:     1
+  nl.tudelft.jpacman.level.Level.move
+Metodi totali di JPacman:          176  (50 classi nl.tudelft.jpacman)
+Probabilita' = 1 / 176 * 100 = 0.568%
+Rispetto ai soli metodi invocati nelle partite (140): 0.714%
+
+== 5. fractested pesato: richieste di sessione su uno stato gia' testato
+
+Modalita' probabilita': gia' testato = lo stesso stato catturato ha gia' avuto una sessione prima nella stessa partita
+Richieste valutate: 3131 (62.6 per partita), scartate dalla coda: 5
+fractested pesato, su tutte le richieste:         0.1591   (1 - fractested = 0.8409)
+fractested pesato, sull'ultimo quarto di ogni partita: 0.2025   (1 - fractested = 0.7975)
+Media dei fractested pesati delle partite:        0.1598
+fractested uniforme (stati coperti / stati distinti, somma sulle partite): 0.5265
+Good-Turing, probabilita' che la prossima richiesta sia su uno stato mai visto: 0.6289
+
+partita    richieste  giaTestate fractested   ultimoQuarto    stati  coperti
+m01               96           5      0.052          0.083       83       36
+m02              154          15      0.097          0.051      135       67
+m03               64           7      0.109          0.125       50       28
+m04               76           8      0.105          0.105       66       33
+m05               51           5      0.098          0.154       43       24
+m06              167          15      0.090          0.095      145       75
+m07               29           3      0.103          0.125       24       11
+m08               75           9      0.120          0.105       64       31
+m09               63           4      0.064          0.000       56       29
+m10               47           6      0.128          0.083       39       19
+m11               85          14      0.165          0.364       62       35
+m12               34           5      0.147          0.000       26       14
+m13               74          25      0.338          0.789       41       24
+m14               50           3      0.060          0.154       44       24
+m15               83          16      0.193          0.238       63       35
+m16                8           1      0.125          0.000        7        1
+m17               35           7      0.200          0.111       27       16
+m18               89          12      0.135          0.130       74       39
+m19              125          15      0.120          0.031      107       59
+m20               65          11      0.169          0.118       52       32
+m21               57           5      0.088          0.067       50       22
+m22               31           5      0.161          0.250       26       10
+m23               60           8      0.133          0.200       46       35
+m24               40           6      0.150          0.100       33       19
+m25               15           3      0.200          0.000       11        5
+m26               65          12      0.185          0.235       47       24
+m27               35           6      0.171          0.111       28       16
+m28               41           6      0.146          0.182       34       16
+m29               59           3      0.051          0.067       54       26
+m30               42           9      0.214          0.364       31       18
+m31               70          17      0.243          0.389       49       31
+m32               23           3      0.130          0.000       19       10
+m33                8           2      0.250          0.000        6        3
+m34               44           7      0.159          0.182       36       23
+m35               48          25      0.521          1.000       22       15
+m36               84          20      0.238          0.191       62       31
+m37               57          11      0.193          0.267       42       20
+m38               36           2      0.056          0.222       33       12
+m39               51           4      0.078          0.154       43       21
+m40              120          73      0.608          0.967       41       23
+m41               81           8      0.099          0.095       70       36
+m42               55           6      0.109          0.143       48       27
+m43              127           9      0.071          0.062      110       49
+m44               45          11      0.244          0.167       34       20
+m45               36           9      0.250          0.778       20       10
+m46               67           7      0.104          0.176       53       30
+m47               56           6      0.107          0.071       45       23
+m48               57           5      0.088          0.067       49       28
+m49               97          15      0.155          0.120       76       37
+m50               54           9      0.167          0.214       45       29
+Richieste una per una, con fractested cumulato e su 20 richieste: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261113-140830_file-50_paralleli-4_fantasmi_p-0.5_jvm-unica_seed-42_k-16/tutti-fractested.csv

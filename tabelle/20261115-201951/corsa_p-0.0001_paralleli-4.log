@@ -1,0 +1,32 @@
+Risultati in: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261115-201951_file-50_paralleli-4_fantasmi_p-0.0001
+Comando: ./lab-jpacman.sh fantasmi mosse=<file> p=0.0001
+File: 50, partite in parallelo: 4, JVM: distinte, ordine: numero. Risultati in: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261115-201951_file-50_paralleli-4_fantasmi_p-0.0001/fantasmi_p=0.0001.csv
+Sequenza: m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 m13 m14 m15 m16 m17 m18 m19 m20 m21 m22 m23 m24 m25 m26 m27 m28 m29 m30 m31 m32 m33 m34 m35 m36 m37 m38 m39 m40 m41 m42 m43 m44 m45 m46 m47 m48 m49 m50 
+[2/50] m02 ok 28s mosse=35/368 score=330 vivo=false tempoInMoveMs=114.1 mediaPerMossaMs=3.26 stati=41 suite=0 test-falliti=0 errori=0
+[3/50] m03 ok 30s mosse=34/441 score=330 vivo=false tempoInMoveMs=118.3 mediaPerMossaMs=3.48 stati=48 suite=0 test-falliti=0 errori=0
+[1/50] m01 ok 32s mosse=43/378 score=360 vivo=false tempoInMoveMs=66.2 mediaPerMossaMs=1.54 stati=49 suite=0 test-falliti=0 errori=0
+[4/50] m04 ok 34s mosse=65/375 score=630 vivo=false tempoInMoveMs=77.1 mediaPerMossaMs=1.19 stati=80 suite=0 test-falliti=0 errori=0
+[5/50] m05 ok 27s mosse=41/471 score=340 vivo=false tempoInMoveMs=64.5 mediaPerMossaMs=1.57 stati=58 suite=0 test-falliti=0 errori=0
+[6/50] m06 ok 25s mosse=24/363 score=170 vivo=false tempoInMoveMs=51.8 mediaPerMossaMs=2.16 stati=33 suite=0 test-falliti=0 errori=0
+[7/50] m07 ok 29s mosse=40/197 score=260 vivo=false tempoInMoveMs=55.0 mediaPerMossaMs=1.38 stati=57 suite=0 test-falliti=0 errori=0
+[8/50] m08 ok 29s mosse=43/72 score=270 vivo=false tempoInMoveMs=33.9 mediaPerMossaMs=0.79 stati=63 suite=0 test-falliti=0 errori=0
+[9/50] m09 ok 26s mosse=35/182 score=50 vivo=false tempoInMoveMs=36.0 mediaPerMossaMs=1.03 stati=50 suite=0 test-falliti=0 errori=0
+[10/50] m10 ok 28s mosse=49/66 score=260 vivo=false tempoInMoveMs=55.3 mediaPerMossaMs=1.13 stati=58 suite=0 test-falliti=0 errori=0
+[12/50] m12 ok 26s mosse=13/108 score=60 vivo=false tempoInMoveMs=21.9 mediaPerMossaMs=1.68 stati=18 suite=0 test-falliti=0 errori=0
+[11/50] m11 ok 31s mosse=63/157 score=270 vivo=false tempoInMoveMs=54.6 mediaPerMossaMs=0.87 stati=82 suite=0 test-falliti=0 errori=0
+[13/50] m13 ok 27s mosse=27/185 score=150 vivo=false tempoInMoveMs=32.2 mediaPerMossaMs=1.19 stati=36 suite=0 test-falliti=0 errori=0
+[14/50] m14 ok 28s mosse=31/104 score=170 vivo=false tempoInMoveMs=49.0 mediaPerMossaMs=1.58 stati=36 suite=0 test-falliti=0 errori=0
+[15/50] m15 ok 29s mosse=56/74 score=160 vivo=false tempoInMoveMs=47.8 mediaPerMossaMs=0.85 stati=72 suite=0 test-falliti=0 errori=0
+[16/50] m16 ok 31s mosse=65/182 score=440 vivo=false tempoInMoveMs=53.5 mediaPerMossaMs=0.82 stati=92 suite=0 test-falliti=0 errori=0
+[17/50] m17 ok 30s mosse=41/203 score=410 vivo=false tempoInMoveMs=573.4 mediaPerMossaMs=13.98 stati=52 suite=1 test-falliti=0 errori=0
+[18/50] m18 ok 34s mosse=71/200 score=550 vivo=false tempoInMoveMs=78.8 mediaPerMossaMs=1.11 stati=101 suite=0 test-falliti=0 errori=0
+[19/50] m19 ok 34s mosse=68/103 score=530 vivo=false tempoInMoveMs=70.5 mediaPerMossaMs=1.04 stati=92 suite=0 test-falliti=0 errori=0
+[20/50] m20 ok 32s mosse=43/288 score=410 vivo=false tempoInMoveMs=47.1 mediaPerMossaMs=1.10 stati=63 suite=0 test-falliti=0 errori=0
+[21/50] m21 ok 37s mosse=93/123 score=740 vivo=false tempoInMoveMs=191.1 mediaPerMossaMs=2.06 stati=116 suite=0 test-falliti=0 errori=0
+[22/50] m22 ok 35s mosse=76/76 score=530 vivo=true tempoInMoveMs=103.5 mediaPerMossaMs=1.36 stati=107 suite=0 test-falliti=0 errori=0
+[23/50] m23 ok 34s mosse=46/143 score=310 vivo=false tempoInMoveMs=88.3 mediaPerMossaMs=1.92 stati=67 suite=0 test-falliti=0 errori=0
+[24/50] m24 ok 36s mosse=56/102 score=310 vivo=false tempoInMoveMs=72.2 mediaPerMossaMs=1.29 stati=71 suite=0 test-falliti=0 errori=0
+[25/50] m25 ok 34s mosse=69/168 score=320 vivo=false tempoInMoveMs=88.0 mediaPerMossaMs=1.28 stati=85 suite=0 test-falliti=0 errori=0
+[26/50] m26 ok 35s mosse=87/277 score=330 vivo=false tempoInMoveMs=93.0 mediaPerMossaMs=1.07 stati=112 suite=0 test-falliti=0 errori=0
+[27/50] m27 ok 31s mosse=32/169 score=170 vivo=false tempoInMoveMs=35.4 mediaPerMossaMs=1.11 stati=47 suite=0 test-falliti=0 errori=0
+[28/50] m28 ok 34s mosse=52/156 score=340 vivo=false tempoInMoveMs=55.8 mediaPerMossaMs=1.07 stati=69 suite=0 test-falliti=0 errori=0

@@ -1,0 +1,16 @@
+partite=50
+annotati=1
+invocati=140
+freq=373101.2
+freqAnnotati=23.236
+tempoMetodoUs=10.160
+chiamate=103734337
+chiamateAnnotati=6274
+sessioni=734
+sessioniPerPartita=14.68
+durataSessioneMs=25.333
+statiNuovi=0.2117
+richiesteNuove=0.9493
+statiDistinti=3326
+statiCoperti=704
+richieste=3592

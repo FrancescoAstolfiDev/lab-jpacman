@@ -1,0 +1,59 @@
+Risultati in: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261123-090302_file-50_paralleli-4_fantasmi_p-0.9_jvm-unica_k-100_seed-32
+Comando: ./lab-jpacman.sh fantasmi mosse=<file> k=100 p=0.9 seed=32
+File: 50, partite in parallelo: 4, JVM: unica, ordine: numero. Risultati in: /home/francesco_astolfi/tesi/lab-jpacman/misure/20261123-090302_file-50_paralleli-4_fantasmi_p-0.9_jvm-unica_k-100_seed-32/fantasmi_jvm=unica_k=100_p=0.9_seed=32.csv
+Sequenza: m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 m13 m14 m15 m16 m17 m18 m19 m20 m21 m22 m23 m24 m25 m26 m27 m28 m29 m30 m31 m32 m33 m34 m35 m36 m37 m38 m39 m40 m41 m42 m43 m44 m45 m46 m47 m48 m49 m50 
+[1/50] m01 errore 202s (JVM con 50 partite)  partita=1 stati=31 suite=30 test-falliti=2 errori=0
+[2/50] m02 errore 202s (JVM con 50 partite)  partita=2 stati=87 suite=76 test-falliti=1 errori=0
+[3/50] m03 errore 202s (JVM con 50 partite)  partita=3 stati=32 suite=29 test-falliti=2 errori=0
+[4/50] m04 errore 202s (JVM con 50 partite)  partita=4 stati=43 suite=40 test-falliti=10 errori=0
+[5/50] m05 errore 202s (JVM con 50 partite)  partita=5 stati=49 suite=49 test-falliti=0 errori=0
+[6/50] m06 errore 202s (JVM con 50 partite)  partita=6 stati=73 suite=60 test-falliti=0 errori=0
+[7/50] m07 errore 202s (JVM con 50 partite)  partita=7 stati=8 suite=8 test-falliti=3 errori=0
+[8/50] m08 errore 202s (JVM con 50 partite)  partita=8 stati=40 suite=37 test-falliti=0 errori=0
+[9/50] m09 errore 202s (JVM con 50 partite)  partita=9 stati=10 suite=10 test-falliti=9 errori=0
+[10/50] m10 errore 202s (JVM con 50 partite)  partita=10 stati=10 suite=8 test-falliti=0 errori=0
+[11/50] m11 errore 202s (JVM con 50 partite)  partita=11 stati=25 suite=23 test-falliti=0 errori=0
+[12/50] m12 errore 202s (JVM con 50 partite)  partita=12 stati=0 suite=0 test-falliti=0 errori=0
+[13/50] m13 errore 202s (JVM con 50 partite)  partita=13 stati=31 suite=27 test-falliti=0 errori=0
+[14/50] m14 errore 202s (JVM con 50 partite)  partita=14 stati=16 suite=16 test-falliti=0 errori=0
+[15/50] m15 errore 202s (JVM con 50 partite)  partita=15 stati=8 suite=7 test-falliti=0 errori=0
+[16/50] m16 errore 202s (JVM con 50 partite)  partita=16 stati=16 suite=15 test-falliti=0 errori=0
+[17/50] m17 errore 202s (JVM con 50 partite)  partita=17 stati=18 suite=16 test-falliti=0 errori=0
+[18/50] m18 errore 202s (JVM con 50 partite)  partita=18 stati=7 suite=7 test-falliti=0 errori=0
+[19/50] m19 errore 202s (JVM con 50 partite)  partita=19 stati=10 suite=9 test-falliti=0 errori=0
+[20/50] m20 errore 202s (JVM con 50 partite)  partita=20 stati=23 suite=22 test-falliti=0 errori=0
+[21/50] m21 errore 202s (JVM con 50 partite)  partita=21 stati=7 suite=7 test-falliti=0 errori=0
+[22/50] m22 errore 202s (JVM con 50 partite)  partita=22 stati=4 suite=4 test-falliti=0 errori=0
+[23/50] m23 errore 202s (JVM con 50 partite)  partita=23 stati=10 suite=10 test-falliti=0 errori=0
+[24/50] m24 errore 202s (JVM con 50 partite)  partita=24 stati=0 suite=0 test-falliti=0 errori=0
+[25/50] m25 errore 202s (JVM con 50 partite)  partita=25 stati=15 suite=15 test-falliti=0 errori=0
+[26/50] m26 errore 202s (JVM con 50 partite)  partita=26 stati=28 suite=25 test-falliti=0 errori=0
+[27/50] m27 errore 202s (JVM con 50 partite)  partita=27 stati=17 suite=15 test-falliti=0 errori=0
+[28/50] m28 errore 202s (JVM con 50 partite)  partita=28 stati=15 suite=13 test-falliti=0 errori=0
+[29/50] m29 errore 202s (JVM con 50 partite)  partita=29 stati=17 suite=13 test-falliti=0 errori=0
+[30/50] m30 errore 202s (JVM con 50 partite)  partita=30 stati=9 suite=8 test-falliti=3 errori=0
+[31/50] m31 errore 202s (JVM con 50 partite)  partita=31 stati=13 suite=10 test-falliti=2 errori=0
+[32/50] m32 errore 202s (JVM con 50 partite)  partita=32 stati=14 suite=12 test-falliti=0 errori=0
+[33/50] m33 errore 202s (JVM con 50 partite)  partita=33 stati=14 suite=13 test-falliti=0 errori=0
+[34/50] m34 errore 202s (JVM con 50 partite)  partita=34 stati=7 suite=7 test-falliti=0 errori=0
+[35/50] m35 errore 202s (JVM con 50 partite)  partita=35 stati=0 suite=0 test-falliti=0 errori=0
+[36/50] m36 errore 202s (JVM con 50 partite)  partita=36 stati=0 suite=0 test-falliti=0 errori=0
+[37/50] m37 errore 202s (JVM con 50 partite)  partita=37 stati=0 suite=0 test-falliti=0 errori=0
+[38/50] m38 errore 202s (JVM con 50 partite)  partita=38 stati=0 suite=0 test-falliti=0 errori=0
+[39/50] m39 errore 202s (JVM con 50 partite)  partita=39 stati=0 suite=0 test-falliti=0 errori=0
+[40/50] m40 errore 202s (JVM con 50 partite)  partita=40 stati=0 suite=0 test-falliti=0 errori=0
+[41/50] m41 errore 202s (JVM con 50 partite)  partita=41 stati=0 suite=0 test-falliti=0 errori=0
+[42/50] m42 errore 202s (JVM con 50 partite)  partita=42 stati=0 suite=0 test-falliti=0 errori=0
+[43/50] m43 errore 202s (JVM con 50 partite)  partita=43 stati=0 suite=0 test-falliti=0 errori=0
+[44/50] m44 errore 202s (JVM con 50 partite)  partita=44 stati=0 suite=0 test-falliti=0 errori=0
+[45/50] m45 errore 202s (JVM con 50 partite)  partita=45 stati=0 suite=0 test-falliti=0 errori=0
+[46/50] m46 errore 202s (JVM con 50 partite)  partita=46 stati=0 suite=0 test-falliti=0 errori=0
+[47/50] m47 errore 202s (JVM con 50 partite)  partita=47 stati=0 suite=0 test-falliti=0 errori=0
+[48/50] m48 errore 202s (JVM con 50 partite)  partita=48 stati=0 suite=0 test-falliti=0 errori=0
+[49/50] m49 errore 202s (JVM con 50 partite)  partita=49 stati=0 suite=0 test-falliti=0 errori=0
+[50/50] m50 errore 202s (JVM con 50 partite)  partita=50 stati=0 suite=0 test-falliti=0 errori=0
+[Riepilogo] spostamentoLimitato    pass=640 skip=0 fail=0
+[Riepilogo] unitaUniche            pass=640 skip=0 fail=0
+[Riepilogo] wrapTunnel             pass=0 skip=640 fail=0
+Finito: 0 eseguiti, 0 gia' presenti
+Nessuna partita riuscita da misurare (esperimenti.sh: codice 0)
